@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Static-site regression checks for local links, anchors and duplicate IDs."""
+# Runs in the Website QA GitHub Actions workflow on site changes.
 
 from __future__ import annotations
 
