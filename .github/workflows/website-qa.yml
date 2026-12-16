@@ -32,3 +32,5 @@ jobs:
           python-version: "3.12"
       - name: Validate local links, anchors and duplicate IDs
         run: python scripts/website_qa.py
+      - name: Check JavaScript syntax
+        run: find . -path './.git' -prune -o -name '*.js' -type f -print0 | xargs -0 -r -n1 node --check
