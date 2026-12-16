@@ -42,12 +42,14 @@
           cell.textContent = String(value ?? "");
         });
       }
+      return true;
     } catch (error) {
       setStatus(authStatus, error.message, true);
       if (/credential|admin access/i.test(error.message)) {
         adminKey = "";
         workspace.hidden = true;
       }
+      return false;
     } finally {
       button.disabled = false;
     }
@@ -57,7 +59,8 @@
     adminKey = byId("api-key").value.trim();
     setStatus(authStatus, "Checking access…");
     try {
-      await loadProducts();
+      const connected = await loadProducts();
+      if (!connected) { adminKey = ""; return; }
       workspace.hidden = false;
       byId("api-key").value = "";
       setStatus(authStatus, "Connected. Key remains in page memory only.");
