@@ -102,8 +102,6 @@ def create_product(payload: ProductInput):
 
 @router.patch("/products/{product_id}", response_model=ProductAdminView, dependencies=[Depends(require_admin)])
 def update_product(product_id: int, payload: ProductPatch):
-    if SessionLocal is None:
-        raise HTTPException(status_code=503, detail="Database is unavailable")
     changes = payload.model_dump(exclude_unset=True)
     if not changes:
         raise HTTPException(status_code=422, detail="No product changes supplied")
@@ -118,6 +116,8 @@ def update_product(product_id: int, payload: ProductPatch):
         changes["currency"] = changes["currency"].upper()
         if not changes["currency"].isalpha():
             raise HTTPException(status_code=422, detail="Currency must be a three-letter code")
+    if SessionLocal is None:
+        raise HTTPException(status_code=503, detail="Database is unavailable")
     with SessionLocal() as session:
         product = session.get(Product, product_id)
         if product is None:
