@@ -20,7 +20,7 @@ The master brand is ELITEAXIS GLOBAL. The store is organised into five product d
 
 ## 2. Product status definitions
 
-- **Published — legacy listing:** already published on Gumroad; must pass package and buyer-delivery QA before launch promotion.
+- **Unpublished — legacy listing:** removed from sale during pre-launch; must pass package and buyer-delivery QA before any relaunch.
 - **Active build:** implementation exists but is not approved for sale.
 - **Priority backlog:** approved next products to create.
 - **Planned family:** category backlog; individual SKUs and specifications are not yet approved.
@@ -29,15 +29,15 @@ The master brand is ELITEAXIS GLOBAL. The store is organised into five product d
 
 No roadmap item is to be represented as available for purchase before its release gate passes.
 
-## 3. Existing Gumroad listings — legacy package QA required
+## 3. Existing Gumroad listings — unpublished; legacy package QA required
 
 | SKU | Product | Current Gumroad price | Listing state | Release note |
 |---|---|---:|---|---|
-| EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | $4.99 | Published | V2 workbook package and buyer download need verification |
-| EA-FIN-001 | Professional Crypto Portfolio Tracker | $6.99 | Published | V2 workbook package and buyer download need verification |
-| EA-TRD-001 | Lightweight Binance & Bitget Crypto Telegram Signal Bot (Python) | $7.99 | Published | Clean source attachments and buyer package need verification |
+| EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | $4.99 | Unpublished | V2 workbook package and buyer download need verification |
+| EA-FIN-001 | Professional Crypto Portfolio Tracker | $6.99 | Unpublished | V2 workbook package and buyer download need verification |
+| EA-TRD-001 | Lightweight Binance & Bitget Crypto Telegram Signal Bot (Python) | $7.99 | Unpublished | Clean source attachments and buyer package need verification |
 
-The prices above are the last connected Gumroad catalogue snapshot (2026-12-16), not a live price feed. Recheck before launch.
+The prices above are the last connected Gumroad catalogue snapshot (2026-12-16), not a live price feed. All three legacy listings were verified unpublished on 2026-12-16; recheck state and price before any relaunch.
 
 ## 4. Active engineering builds
 
@@ -217,4 +217,4 @@ Services require a written scope, delivery milestones, acceptance criteria, supp
 
 ## 11. Launch policy
 
-The store is in **pre-launch build mode**. Existing Gumroad listings remain technically published, but ELITEAXIS will not begin its coordinated commercial launch or promote them as launch-ready until the complete agreed catalogue structure, product packages, website sections, support and buyer journey have passed the launch gate. Compliance-gated categories remain clearly marked and unavailable.
+The store is in **pre-launch build mode**. All three legacy Gumroad listings are currently unpublished. ELITEAXIS will not begin its coordinated commercial launch or promote any product as launch-ready until the complete agreed catalogue structure, product packages, website sections, support and buyer journey have passed the launch gate. Compliance-gated categories remain clearly marked and unavailable.
