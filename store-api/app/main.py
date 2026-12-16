@@ -3,6 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import get_settings
 from app.db import check_database
+from app.routes.catalog import router as catalog_router
 
 settings = get_settings()
 
@@ -13,6 +14,8 @@ app = FastAPI(
     docs_url="/docs" if settings.app_env != "production" else None,
     redoc_url=None,
 )
+
+app.include_router(catalog_router)
 
 app.add_middleware(
     CORSMiddleware,
