@@ -1,4 +1,5 @@
 from sqlalchemy import create_engine, text
+from sqlalchemy.engine import make_url
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
 from app.config import get_settings
@@ -9,16 +10,20 @@ class Base(DeclarativeBase):
 
 
 def _build_engine():
-    url = get_settings().database_url.strip()
-    if not url:
+    raw_url = get_settings().database_url.strip()
+    if not raw_url:
         return None
-    # Neon requires TLS. Do not log or expose the connection URL.
-    connect_args = {"sslmode": "require"} if url.startswith(("postgres://", "postgresql://")) else {}
+
+    # Neon connection strings use TLS. Pin the installed psycopg v3 driver.
+    url = make_url(raw_url)
+    if url.drivername in {"postgres", "postgresql"}:
+        url = url.set(drivername="postgresql+psycopg")
+
     return create_engine(
         url,
         pool_pre_ping=True,
         pool_recycle=300,
-        connect_args=connect_args,
+        connect_args={"sslmode": "require"},
     )
 
 
