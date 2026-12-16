@@ -44,17 +44,32 @@
   <div class="catalogue-topline"><span class="eyebrow dark">MASTER PRODUCT CATALOGUE / EA DIGITAL + EA CREATIVE</span><span class="catalogue-count">3 LIVE PRODUCTS · 2 ACTIVE BUILDS · MULTI-CATEGORY ROADMAP</span></div>
   <div class="catalogue-title"><div><h3>All products. <em>One catalogue.</em></h3><p>Browse the full ELITEAXIS GLOBAL product plan. Availability is shown honestly: only released products have purchase links; planned collections are not advertised as ready to buy.</p></div><a href="https://eliteaxisglobal.gumroad.com/" target="_blank" rel="noopener noreferrer" class="catalogue-store-link">Shop available products ↗</a></div>
   <div class="catalogue-status-legend"><span class="legend-live">AVAILABLE NOW</span><span class="legend-build">IN DEVELOPMENT</span><span class="legend-plan">PLANNED</span><span class="legend-gated">COMPLIANCE-GATED</span></div>
+  <div class="catalogue-controls" role="search" aria-label="Filter the product catalogue">
+    <label class="catalogue-search-field" for="catalogue-search">FIND A PRODUCT
+      <input id="catalogue-search" type="search" placeholder="Search products, tools, templates…" autocomplete="off">
+    </label>
+    <label class="catalogue-filter-field" for="catalogue-availability">AVAILABILITY
+      <select id="catalogue-availability">
+        <option value="all">All statuses</option>
+        <option value="available">Available now</option>
+        <option value="development">In development</option>
+        <option value="planned">Planned</option>
+        <option value="gated">Compliance-gated</option>
+      </select>
+    </label>
+    <p id="catalogue-results" class="catalogue-results" aria-live="polite">Showing the full product roadmap.</p>
+  </div>
   <div class="catalogue-groups">
-    <article class="catalogue-group catalogue-live"><div class="catalogue-group-head"><span>01 / EA DIGITAL</span><b>AVAILABLE NOW</b></div><h4>Published Gumroad products</h4><ul>
+    <article class="catalogue-group catalogue-live" data-availability="available"><div class="catalogue-group-head"><span>01 / EA DIGITAL</span><b>AVAILABLE NOW</b></div><h4>Published Gumroad products</h4><ul>
       <li><span>Professional Crypto Portfolio Tracker</span><small>EA-FIN-001 · Excel workbook · $6.99</small><a href="https://eliteaxisglobal.gumroad.com/l/pfgye">View / buy ↗</a></li>
       <li><span>Lightweight Binance &amp; Bitget Crypto Telegram Signal Bot</span><small>EA-TRD-001 · Python source · $7.99</small><a href="https://eliteaxisglobal.gumroad.com/l/lldwvb">View / buy ↗</a></li>
       <li><span>Crypto Airdrop &amp; Wallet Farming Tracker</span><small>EA-WEB3-001 · Excel workbook · $4.99</small><a href="https://eliteaxisglobal.gumroad.com/l/cmlcim">View / buy ↗</a></li>
     </ul><p class="catalogue-foot">These are published listings. Product file contents and end-to-end buyer delivery still require a full QA pass.</p></article>
-    <article class="catalogue-group catalogue-build"><div class="catalogue-group-head"><span>02 / EA DIGITAL</span><b>IN DEVELOPMENT</b></div><h4>Active software releases</h4><ul>
+    <article class="catalogue-group catalogue-build" data-availability="development"><div class="catalogue-group-head"><span>02 / EA DIGITAL</span><b>IN DEVELOPMENT</b></div><h4>Active software releases</h4><ul>
       <li><span>Python FastAPI REST API Starter Kit</span><small>EA-API-001 · Backend / developer toolkit</small><em>Release candidate · not for sale</em></li>
       <li><span>Payment &amp; Webhook Integration Starter Kit</span><small>EA-API-002 · HMAC, idempotency, sandbox checkout</small><em>Release candidate · PR review pending</em></li>
     </ul><p class="catalogue-foot">Engineering packages are being prepared. Commercial licence, support terms, price and customer fulfilment checks remain open.</p></article>
-    <article class="catalogue-group"><div class="catalogue-group-head"><span>03 / EA DIGITAL</span><b>PRIORITY ROADMAP</b></div><h4>Next products to build</h4><ul>
+    <article class="catalogue-group" data-availability="planned"><div class="catalogue-group-head"><span>03 / EA DIGITAL</span><b>PRIORITY ROADMAP</b></div><h4>Next products to build</h4><ul>
       <li><span>Premium Business Website Template Pack</span><small>EA-WEB-001 · Responsive business / portfolio sites</small><em>Planned</em></li>
       <li><span>AI Prompt &amp; Workflow Toolkit</span><small>EA-AI-001 · Business, developer and creator workflows</small><em>Planned</em></li>
       <li><span>Business Branding &amp; Social Media Kit</span><small>EA-CRE-001 · Brand worksheets and editable social layouts</small><em>Planned</em></li>
@@ -63,7 +78,7 @@
       <li><span>E-commerce Website Starter Package</span><small>EA-WEB-002 · Storefront, catalogue and hosted checkout</small><em>Planned</em></li>
       <li><span>Interactive Game &amp; Digital Asset Pack</span><small>EA-GAME-001 · Original game prototype and assets</small><em>Planned</em></li>
     </ul></article>
-    <article class="catalogue-group"><div class="catalogue-group-head"><span>04 / EA DIGITAL</span><b>FUTURE PRODUCT FAMILIES</b></div><h4>Software, AI &amp; business systems</h4><ul>
+    <article class="catalogue-group" data-availability="planned"><div class="catalogue-group-head"><span>04 / EA DIGITAL</span><b>FUTURE PRODUCT FAMILIES</b></div><h4>Software, AI &amp; business systems</h4><ul>
       <li><span>SaaS &amp; Micro-SaaS Starter Kits</span><small>Web apps, admin dashboards, subscription-ready foundations</small><em>Planned</em></li>
       <li><span>Developer Libraries &amp; API Toolkits</span><small>Python, FastAPI, integrations, testing and security utilities</small><em>Planned</em></li>
       <li><span>AI Agents &amp; Automation Workflows</span><small>Agent templates, prompt systems and task automation</small><em>Planned</em></li>
@@ -76,14 +91,14 @@
       <li><span>Marketing &amp; E-commerce Tools</span><small>Campaign planners, product catalogues and seller workflows</small><em>Planned</em></li>
       <li><span>Cybersecurity &amp; Data Utilities</span><small>Defensive checklists, data processing and analytics resources</small><em>Planned</em></li>
     </ul></article>
-    <article class="catalogue-group"><div class="catalogue-group-head"><span>05 / EA DIGITAL</span><b>CREATOR &amp; MEDIA PRODUCTS</b></div><h4>Creative technology collections</h4><ul>
+    <article class="catalogue-group" data-availability="planned"><div class="catalogue-group-head"><span>05 / EA DIGITAL</span><b>CREATOR &amp; MEDIA PRODUCTS</b></div><h4>Creative technology collections</h4><ul>
       <li><span>AI Image, Video &amp; Film Creator Packs</span><small>Prompt systems, storyboards, production workflows and original media</small><em>Planned</em></li>
       <li><span>Photography, Video &amp; Audio Packs</span><small>Original stock-style assets, sound effects and editing resources</small><em>Planned</em></li>
       <li><span>3D, Architecture &amp; Interior Assets</span><small>Models, scenes, materials, presentation and visualization assets</small><em>Planned</em></li>
       <li><span>Publishing &amp; Writing Kits</span><small>Editorial templates, ebooks and creator publishing resources</small><em>Planned</em></li>
       <li><span>Games, Apps &amp; Interactive Assets</span><small>Original mobile, web and PC prototypes, UI packs and game assets</small><em>Planned</em></li>
     </ul></article>
-    <article class="catalogue-group catalogue-creative"><div class="catalogue-group-head"><span>06 / EA CREATIVE</span><b>CREATIVE CATALOGUE</b></div><h4>Design, templates &amp; digital downloads</h4><ul>
+    <article class="catalogue-group catalogue-creative" data-availability="planned"><div class="catalogue-group-head"><span>06 / EA CREATIVE</span><b>CREATIVE CATALOGUE</b></div><h4>Design, templates &amp; digital downloads</h4><ul>
       <li><span>Business &amp; Brand Identity Templates</span><small>Brand kits, logos where rights-cleared, stationery and pitch assets</small><em>Planned</em></li>
       <li><span>Canva &amp; Social Media Templates</span><small>Posts, stories, content calendars and marketing layouts</small><em>Planned</em></li>
       <li><span>Wall Art, Posters &amp; Printable Decor</span><small>Original artwork, typography and printable collections</small><em>Planned</em></li>
@@ -94,7 +109,7 @@
       <li><span>Home, Interior &amp; Architecture Printables</span><small>Room planners, moodboards and design presentation templates</small><em>Planned</em></li>
       <li><span>Mockups, Travel &amp; Seasonal Collections</span><small>Presentation mockups, trip planners and seasonal designs</small><em>Planned</em></li>
     </ul></article>
-    <article class="catalogue-group catalogue-gated"><div class="catalogue-group-head"><span>07 / SPECIAL COLLECTIONS</span><b>COMPLIANCE-GATED</b></div><h4>Only after eligibility checks</h4><ul>
+    <article class="catalogue-group catalogue-gated" data-availability="gated"><div class="catalogue-group-head"><span>07 / SPECIAL COLLECTIONS</span><b>COMPLIANCE-GATED</b></div><h4>Only after eligibility checks</h4><ul>
       <li><span>Digital Gift Cards &amp; Branded Vouchers</span><small>Verified issuer/supplier, regional validity and redemption terms required</small><em>Not available for purchase</em></li>
       <li><span>NFTs &amp; Digital Collectibles</span><small>Original rights-cleared assets, platform eligibility and legal review required</small><em>Not available for purchase</em></li>
     </ul><p class="catalogue-foot">No unauthorised third-party gift-card codes, unverified stored value or unapproved collectible drops will be listed.</p></article>
