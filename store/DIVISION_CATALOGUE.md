@@ -11,7 +11,7 @@
 | Division | Dedicated page | Primary scope | Current verified build coverage |
 |---|---|---|---|
 | EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001, EA-WEB-002 and EA-BIZ-001 active builds; three legacy listings paused |
-| EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 active build |
+| EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 and EA-CRE-002 active builds |
 | EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001 active build |
 | EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001 active prototype |
 | EA NFT & DIGITAL COLLECTIBLES | [Open division page](divisions/ea-nft-digital-collectibles.html) | Original art, limited-edition digital collectibles, metadata and real utility-linked concepts | Compliance-gated; no release build or sales |
@@ -54,7 +54,7 @@
 9. Mockups, travel and seasonal collections, only with clear asset/font rights.
 
 ### Current SKU allocation
-- EA-CRE-001 — Business Branding & Social Media Kit (active build v0.1.0; cross-editor and platform QA pending).
+- EA-CRE-001 — Business Branding & Social Media Kit (active build v0.1.0; cross-editor and platform QA pending).\n- EA-CRE-002 — Premium Brand Identity Presentation Kit (active build v0.1.0; 12-slide PowerPoint deck generated and CI verified; visual/editorial and font/IP review pending).
 
 ## 03 — EA AI STUDIO
 
@@ -136,7 +136,7 @@ A separate compliance-gated collection, not a division. Only verified authorised
 | SKU | Product | Scope | Verified state |
 |---|---|---|---|
 | EA-CRE-001 | Business Branding & Social Media Kit | Editable SVG social layouts, brand board, palette tokens and preview assets. | ACTIVE BUILD — CROSS-EDITOR QA PENDING |
-| EA-CRE-002 | Premium Brand Identity Presentation Kit | Brand strategy deck, logo usage pages, typography and colour-system presentation templates. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-002 | Premium Brand Identity Presentation Kit | Brand strategy deck, logo usage pages, typography and colour-system presentation templates. | ACTIVE BUILD — 12-SLIDE PPTX + PACKAGE CI PASS |
 | EA-CRE-003 | Social Media Content Calendar & Post Templates | Editable monthly content planner with post, story and campaign layout templates. | PLANNED — SPECIFICATION ONLY |
 | EA-CRE-004 | Architecture Portfolio & Project Sheet Pack | Project boards, plans/elevations presentation sheets and portfolio layouts for architecture work. | PLANNED — SPECIFICATION ONLY |
 | EA-CRE-005 | Interior Moodboard & Material Palette Kit | Room concept boards, finish schedules, furniture selections and material comparison sheets. | PLANNED — SPECIFICATION ONLY |
