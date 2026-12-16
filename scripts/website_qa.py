@@ -6,6 +6,7 @@ from __future__ import annotations
 
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -60,6 +61,20 @@ def main() -> int:
             failures.append(
                 f"{page.relative_to(ROOT)}: duplicate IDs: {', '.join(sorted(parser.duplicates))}"
             )
+
+    for stylesheet in ROOT.rglob("*.css"):
+        if any(part in SKIP_DIRS for part in stylesheet.relative_to(ROOT).parts):
+            continue
+        css = stylesheet.read_text(encoding="utf-8")
+        for raw_url in re.findall(r"url\\(\\s*['\\\"]?([^)'\"\\s]+)", css, flags=re.IGNORECASE):
+            scheme = urlsplit(raw_url).scheme.lower()
+            if scheme or raw_url.startswith(("//", "#")):
+                continue
+            target, _ = local_target(stylesheet, raw_url)
+            if not target.is_file():
+                failures.append(
+                    f"{stylesheet.relative_to(ROOT)}: missing CSS asset: {raw_url}"
+                )
 
     for page, parser in parsed_pages.items():
         for attribute, raw_url in parser.links:
