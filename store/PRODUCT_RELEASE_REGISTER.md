@@ -1,0 +1,75 @@
+# ELITEAXIS GLOBAL — Product Release Register
+
+**Updated:** 2026-12-17  
+**Operating mode:** Pre-launch; no product may be promoted or sold until its individual release gates pass.  
+**Source of truth:** This register records verified platform state and known build evidence. It does not imply every product has been tested or is ready.
+
+## Release status
+
+| SKU | Product | Division | Current verified state | Next required work |
+|---|---|---|---|---|
+| EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | EA DIGITAL | Gumroad unpublished. Existing buyer attachment is named `crypto_airdrop_tracker.xlsx`, but Gumroad reports file type ZIP (6,612 bytes). V2 workbook was created in the prior build session; current runtime does not contain that generated file for reinspection. | Rebuild/retrieve the V2 workbook in the active build environment; open with a spreadsheet engine; test formulas, dropdowns, date handling, dashboard and print/export; upload final package; re-download and test buyer delivery. |
+| EA-FIN-001 | Professional Crypto Portfolio Tracker | EA DIGITAL | Gumroad unpublished. Existing attachment is named `crypto_portfolio_tracker.xlsx`, but Gumroad reports file type ZIP (5,996 bytes). V2 workbook was created in the prior build session; current runtime does not contain that generated file for reinspection. | Rebuild/retrieve V2 workbook; test formulas, allocation, cost basis, P/L, edge cases and recalculation; upload final package; re-download and test buyer delivery. |
+| EA-TRD-001 | Binance & Bitget Crypto Telegram Signal Bot | EA DIGITAL | Gumroad unpublished. Eight attachments remain, mixing legacy files and duplicated V2 guides/source. Connector exposes no file-removal operation. V2 Python source passed syntax compilation in prior build session; no live exchange or Telegram test is recorded. | Clean attachment set in Gumroad product editor; verify exact source/requirements/README; run isolated tests and public ticker smoke tests; test Telegram only with a controlled test bot; re-download final ZIP and verify manifest/checksum. |
+| EA-API-001 | Python FastAPI REST API Starter Kit | EA DIGITAL | Private repo PR #13 merged; CI passed 24 tests, Ruff, pip-audit, wheel/sdist and Docker health smoke test. Not approved for sale. | Owner review of dependency licences; clean install on supported OS; verify documentation and commercial licence/support terms; prepare final listing and buyer-delivery QA. |
+| EA-API-002 | Payment & Webhook Integration Starter Kit | EA DIGITAL | Draft PR #14; prior CI passed 45 tests, Ruff, pip-audit, wheel/sdist, dependency licence inventory and Docker health smoke test. Sandbox-only scope. PR branch sync/merge and security review remain. | Sync branch with main; re-run CI; review webhook authenticity, replay/idempotency, body limits, tenant isolation and production exclusions; approve licence/support and buyer package. |
+| EA-WEB-001 | Premium Business Website Template Pack | EA DIGITAL | Priority backlog; no release package verified. | Define supported stack, responsive pages, reusable components, accessibility, setup guide, licence and demo site; build and test. |
+| EA-AI-001 | AI Prompt & Workflow Toolkit | EA AI STUDIO | Priority backlog; no release package verified. | Create tested prompt/workflow library with model/tool requirements, input/output examples, limitations and versioned documentation. |
+| EA-CRE-001 | Business Branding & Social Media Kit | EA CREATIVE | Priority backlog; no release package verified. | Produce original editable assets, export formats, font/image rights inventory, usage licence and preview media. |
+| EA-TRD-002 | Advanced Trading Risk & Journal Toolkit | EA DIGITAL | Priority backlog; no release package verified. | Build and test risk sizing, fees, R-multiple, journal and performance-review calculations; disclose educational/recordkeeping scope and no profit guarantee. |
+| EA-AUTO-001 | Business Automation Toolkit | EA DIGITAL | Priority backlog; no release package verified. | Define safe Python utilities and sample workflows; include dry-run modes, configuration examples, logs, security guidance and tests. |
+| EA-WEB-002 | E-commerce Website Starter Package | EA DIGITAL | Priority backlog; no release package verified. | Build responsive catalogue and product pages with hosted-checkout integration points; document deployment and security boundaries. |
+| EA-GAME-001 | Interactive Game & Digital Asset Pack | EA GAMES & INTERACTIVE | Priority backlog; no release package verified. | Deliver a playable original build, controls, supported-browser matrix, source/assets, rights inventory and gameplay QA. |
+
+## Division coverage register
+
+### EA DIGITAL
+- Developer kits and APIs: EA-API-001, EA-API-002; further libraries, automation utilities, SaaS foundations and dashboards remain planned.
+- Business operations: planner, SOP, automation and KPI/reporting products remain planned.
+- Finance and trading: EA-FIN-001, EA-TRD-001 and EA-TRD-002; workbook and bot delivery QA remains open.
+- Crypto/Web3: read-only tracking and research utilities; no custody, withdrawal or automated trading capability is implied.
+- Education/career, marketing/e-commerce, cybersecurity/data and productivity/knowledge families remain planned.
+
+### EA CREATIVE
+- Branding, social media, presentation, resume, planner, printable, illustration, digital art, architecture/3D, photography/mockup and event-template families remain planned until original assets and licences are verified.
+
+### EA AI STUDIO
+- Prompt systems, agent/workflow packs, image/video storyboards and creator production kits remain planned until model dependencies, reproducibility limits and rights are documented.
+
+### EA GAMES & INTERACTIVE
+- Original games, prototypes, game UI/assets and interactive storytelling remain planned until playable-build and asset-rights QA pass.
+
+### EA NFT & DIGITAL COLLECTIBLES
+- Compliance-gated. No minting or sales until IP ownership, platform availability, legal/tax treatment, payout eligibility and customer disclosures are verified.
+
+### ELITEAXIS GLOBAL SERVICES
+- Separate service line: websites, web apps, e-commerce catalogues, dashboards, Python/FastAPI backends, REST API integrations, secure webhooks and workflow automation. Each engagement needs a written scope, milestones, acceptance criteria and support boundary.
+
+### Gift cards and vouchers
+- Separate compliance-gated collection. No codes or stored-value products until authorised supply, region restrictions, expiry, redemption and fulfilment are verified.
+
+## Store and payment controls
+- Website is the catalogue and product-discovery layer.
+- Gumroad remains the hosted checkout and digital-delivery provider.
+- All three legacy Gumroad listings were verified unpublished on 2026-12-16.
+- The public website must not display an item as available unless its matching package and checkout state have been verified.
+- No entitlement is granted from an unverified notification; payment must be independently verified with the provider.
+- Do not place API secrets, private keys, exchange credentials or customer payment data in public files.
+- Etsy remains excluded.
+- No production crypto custody, exchange trading, withdrawals or payment processing is enabled by this register.
+
+## Universal release gate
+- [ ] Specification, target buyer and supported use cases approved
+- [ ] Final deliverables generated and independently opened/tested
+- [ ] README, setup guide, version and file manifest included
+- [ ] Third-party licences, IP and commercial redistribution rights reviewed
+- [ ] Security/privacy and honest limitations reviewed
+- [ ] Cover and preview media checked at full resolution
+- [ ] Pricing and platform fees reviewed using current evidence
+- [ ] Gumroad listing and file order checked
+- [ ] Final files re-downloaded from Gumroad and buyer workflow tested
+- [ ] Support/refund details and receipt instructions verified
+- [ ] Website category, product page, mobile layout and links tested
+- [ ] Final release approval recorded
+
+**Launch rule:** No product is to be republished merely because its source code or draft files exist. Each product must independently pass the release gate, and the coordinated store launch remains paused until the agreed divisions and buyer journey are complete.
