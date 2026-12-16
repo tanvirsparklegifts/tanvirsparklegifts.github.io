@@ -101,3 +101,14 @@ html{scroll-padding-top:92px}
  .product-visual{height:225px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Official Gumroad marketplace bridge */
+.marketplace{background:radial-gradient(circle at 85% 45%,rgba(0,217,255,.12),transparent 34%),linear-gradient(120deg,#0B0D16,#151C2B);color:#E5E7EB}
+.marketplace-inner{display:flex;align-items:center;justify-content:space-between;gap:38px;border:1px solid #344256;border-radius:9px;padding:38px;background:linear-gradient(135deg,#151F2E,#101725)}
+.marketplace-inner h2{font:700 clamp(30px,4vw,44px)/1.12 Manrope,sans-serif;letter-spacing:-.045em;margin:13px 0}
+.marketplace-inner h2 em{font-style:normal;color:var(--cyan)}
+.marketplace-inner p{max-width:610px;color:#AEB8C8;font-size:13px;line-height:1.85;margin:0}
+.marketplace-meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:22px;color:#8F9BAE;font-size:8px;letter-spacing:.13em}
+.marketplace-meta span:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--cyan);margin:0 8px 1px 0}
+.marketplace-button{flex-shrink:0}
+@media(max-width:800px){.marketplace-inner{display:block;padding:27px}.marketplace-button{margin-top:24px}}
