@@ -10,7 +10,7 @@
 
 | Division | Dedicated page | Primary scope | Current verified build coverage |
 |---|---|---|---|
-| EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001 active builds; three legacy listings paused |
+| EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001, EA-WEB-002 and EA-BIZ-001 active builds; three legacy listings paused |
 | EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 active build |
 | EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001 active build |
 | EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001 active prototype |
@@ -38,7 +38,7 @@
 - EA-FIN-001 — Professional Crypto Portfolio Tracker (legacy listing unpublished; workbook QA required).
 - EA-WEB3-001 — Crypto Airdrop & Wallet Farming Tracker (legacy listing unpublished; workbook QA required).
 - EA-TRD-001 — Binance & Bitget Crypto Telegram Signal Bot (legacy listing unpublished; attachment cleanup and isolated QA required).
-- EA-WEB-002 — E-commerce Website Starter Package (priority backlog; package not yet verified).
+- EA-WEB-002 — E-commerce Website Starter Package (active build v0.1.0; Chromium/Firefox/WebKit QA and axe-core automated WCAG 2.1 A/AA scan passed; not for sale).\n- EA-BIZ-001 — Business Operations & SOP Toolkit (active build v0.1.0; ten SOPs and five CSV templates; package CI passed; editorial and spreadsheet compatibility QA pending).
 
 ## 02 — EA CREATIVE
 
@@ -128,8 +128,8 @@ A separate compliance-gated collection, not a division. Only verified authorised
 | EA-FIN-001 | Professional Crypto Portfolio Tracker | Manual holdings, cost basis, allocation and estimated P/L workbook. | LEGACY — UNPUBLISHED; REBUILD/QA REQUIRED |
 | EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | Manual project, wallet-label, gas-fee, claim-window and vesting research tracker. | LEGACY — UNPUBLISHED; REBUILD/QA REQUIRED |
 | EA-TRD-001 | Binance & Bitget Crypto Telegram Signal Bot | Read-only public spot-ticker monitoring and optional Telegram alert source package. | LEGACY — UNPUBLISHED; CLEANUP/QA REQUIRED |
-| EA-WEB-002 | E-commerce Website Starter Package | Responsive storefront, product catalogue, product detail pages and hosted-checkout handoff. | PLANNED — PACKAGE NOT VERIFIED |
-| EA-BIZ-001 | Business Operations & SOP Toolkit | Editable business plan, SOP library, client workflow, KPI and operating review templates. | PLANNED — SPECIFICATION ONLY |
+| EA-WEB-002 | E-commerce Website Starter Package | Responsive storefront, product catalogue, product detail pages and hosted-checkout handoff. | ACTIVE BUILD — CROSS-BROWSER + AUTOMATED ACCESSIBILITY QA PASS |
+| EA-BIZ-001 | Business Operations & SOP Toolkit | Editable business plan, SOP library, client workflow, KPI and operating review templates. | ACTIVE BUILD — PACKAGE CI PASS; EDITORIAL/SPREADSHEET QA PENDING |
 
 ### 02 — EA CREATIVE
 
