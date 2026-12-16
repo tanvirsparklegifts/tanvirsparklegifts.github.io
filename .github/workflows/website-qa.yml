@@ -1,0 +1,34 @@
+name: Website QA
+
+on:
+  push:
+    paths:
+      - "**/*.html"
+      - "**/*.css"
+      - "**/*.js"
+      - "assets/**"
+      - "store/**"
+      - "tools.html"
+      - "scripts/website_qa.py"
+      - ".github/workflows/website-qa.yml"
+  pull_request:
+    paths:
+      - "**/*.html"
+      - "**/*.css"
+      - "**/*.js"
+      - "assets/**"
+      - "store/**"
+      - "tools.html"
+      - "scripts/website_qa.py"
+      - ".github/workflows/website-qa.yml"
+
+jobs:
+  static-site-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate local links, anchors and duplicate IDs
+        run: python scripts/website_qa.py
