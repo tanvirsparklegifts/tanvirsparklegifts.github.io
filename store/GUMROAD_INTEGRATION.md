@@ -23,11 +23,21 @@ Official Gumroad guidance:
 
 | Product | Gumroad permalink | Price | State |
 |---|---|---:|---|
-| Crypto Airdrop & Wallet Farming Tracker | cmlcim | $9.99 | Published |
-| Professional Crypto Portfolio Tracker | pfgye | $9.99 | Published |
-| Lightweight Binance & Bitget Crypto Telegram Signal Bot (Python) | lldwvb | $9.99 | Published |
+| Crypto Airdrop & Wallet Farming Tracker | cmlcim | $4.99 | Published |
+| Professional Crypto Portfolio Tracker | pfgye | $6.99 | Published |
+| Lightweight Binance & Bitget Crypto Telegram Signal Bot (Python) | lldwvb | $7.99 | Published |
 | Crypto Risk & Position Size Calculator | dspjnw | $9.99 minimum | Unpublished pending file QA |
 | Python FastAPI REST API Starter Kit | EA-API-001 | TBD | Preparing for release |
+
+## Verified catalogue snapshot — 2026-12-16
+
+The three published product names, USD prices, published flags and canonical URLs above were checked against the connected Gumroad seller catalogue on 2026-12-16. The website cards currently display the matching USD prices. Re-check Gumroad before any price or availability change; this document is a dated snapshot, not a live price feed.
+
+## Sale notification and order automation design
+
+Gumroad Ping is a notification trigger, not proof of payment. The future receiver must accept only the minimum event identifier, authenticate the configured endpoint with a high-entropy secret, fetch the sale independently from the Gumroad Sales API using a server-side token, and base order state only on the API response. Never trust buyer email, amount, product name, refund flags or license data from the incoming Ping body. Deduplicate provider events in the database and distinguish sale, refund and dispute event types. Do not grant an entitlement until the verified sale maps to an approved product and is not refunded, partially refunded or charged back. Refunds, disputes and entitlement revocation must be auditable; sensitive customer actions remain human-reviewed.
+
+Keep all Gumroad tokens and webhook secrets in Render's secret environment settings. Do not add credentials to this repository, website JavaScript, public HTML or logs. A webhook endpoint must acknowledge promptly and process durable work asynchronously; add a reconciliation job against Gumroad sales to recover missed notifications. No webhook has been configured yet, and no order processing is currently live.
 
 ## Synchronization rules
 
