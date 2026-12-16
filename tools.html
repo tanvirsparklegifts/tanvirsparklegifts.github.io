@@ -7,6 +7,7 @@
 <link rel="canonical" href="https://tanvirsparklegifts.github.io/tools.html">
 <title>Interactive Tools — ELITEAXIS GLOBAL</title>
 <link rel="stylesheet" href="assets/tools.css">
+<link rel="stylesheet" href="/assets/support-agent.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="./">ELITEAXIS <span>GLOBAL</span></a><nav><a href="./">Main website</a><a href="store/">Digital store</a><a href="#portfolio">Portfolio</a><a href="#risk">Risk calculator</a></nav></header>
@@ -43,4 +44,5 @@
 <div class="panel"><form id="bot-form" class="form-grid"><label>Exchange<select id="bot-exchange"><option value="binance">Binance</option><option value="bitget">Bitget</option></select></label><label>Market pair<input id="bot-symbol" maxlength="20" value="BTC/USDT"></label><label>Polling interval (seconds)<input id="bot-interval" type="number" min="30" max="3600" value="60"></label><label>Alert threshold (%)<input id="bot-threshold" type="number" min="0.1" max="100" step="0.1" value="2"></label><button class="action" type="submit">Generate template</button></form><label class="output-label">Example configuration — placeholders only<textarea id="bot-output" readonly rows="9"></textarea></label><button class="secondary" id="copy-config" type="button">Copy template</button><p class="notice">Use read-only API permissions only. Never enable withdrawals or trading permissions for an alert-only bot. Keep real API keys and Telegram tokens on a protected server, never in this browser page. Generated settings do not start a bot or send alerts.</p><a class="text-link" href="https://eliteaxisglobal.gumroad.com/l/lldwvb" target="_blank" rel="noopener">View Python source starter on Gumroad ↗</a></div></section>
 <footer><a href="./">← ELITEAXIS GLOBAL</a><span>TOOLS ARE PROVIDED AS-IS · VERIFY INPUTS INDEPENDENTLY</span></footer>
 </main><script src="assets/tools.js"></script>
+<script src="/assets/support-agent.js" defer></script>
 </body></html>
