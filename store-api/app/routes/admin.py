@@ -24,7 +24,7 @@ def require_admin(authorization: str | None = Header(default=None)) -> None:
 
 
 class ProductInput(BaseModel):
-    model_config = ConfigDict(str_strip_whitespace=True)
+    model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
 
     sku: str = Field(min_length=2, max_length=80, pattern=r"^[A-Za-z0-9._-]+$")
     slug: str = Field(min_length=2, max_length=160, pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -107,7 +107,14 @@ def update_product(product_id: int, payload: ProductPatch):
     changes = payload.model_dump(exclude_unset=True)
     if not changes:
         raise HTTPException(status_code=422, detail="No product changes supplied")
-    if "currency" in changes and changes["currency"] is not None:
+    if any(value is None for value in changes.values()):
+        raise HTTPException(status_code=422, detail="Null values are not valid product updates")
+    if changes.get("status") == ProductStatus.active:
+        raise HTTPException(
+            status_code=422,
+            detail="Product activation is disabled until the release-approval workflow is implemented",
+        )
+    if "currency" in changes:
         changes["currency"] = changes["currency"].upper()
         if not changes["currency"].isalpha():
             raise HTTPException(status_code=422, detail="Currency must be a three-letter code")
@@ -116,8 +123,7 @@ def update_product(product_id: int, payload: ProductPatch):
         if product is None:
             raise HTTPException(status_code=404, detail="Product not found")
         for field, value in changes.items():
-            if value is not None:
-                setattr(product, field, value)
+            setattr(product, field, value)
         try:
             session.commit()
             session.refresh(product)
