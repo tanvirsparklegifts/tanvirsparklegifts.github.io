@@ -1,57 +1,51 @@
 # ELITEAXIS GLOBAL Store API
 
-Private-data-free application source for the ELITEAXIS GLOBAL digital commerce backend. This service is intentionally isolated under `store-api/`; it does not share AETHERON, BLACK LOTUS, or the Visa/CyberSource sandbox database.
+Private-data-free application source for the ELITEAXIS GLOBAL digital commerce backend. This service is isolated under `store-api/`; it does not share AETHERON, BLACK LOTUS, or any other project database.
 
 ## Current phase
 
-Phase 1 — backend foundation:
-- FastAPI application and configuration
-- Neon PostgreSQL connection support
-- SQLAlchemy data models for catalogue, customers, orders, payment events and digital entitlements
-- Health and database-readiness endpoints
+Phase 2 — backend foundation and protected product administration:
+- FastAPI application and Neon PostgreSQL connection
+- Catalogue endpoint exposes active products only
+- Admin product listing, draft creation and controlled product updates
+- Admin routes require a server-side `ADMIN_API_KEY` bearer credential
+- New products are forced to draft status; publishing is a separate deliberate QA decision
+- CI tests cover health, readiness, catalogue bounds and admin access guards
 
-Not implemented yet: checkout, payment capture, webhook handlers, customer authentication, admin authentication, protected downloads, refunds, or live payment processing. Do not advertise the store as transactional until these are implemented and tested.
+Not implemented: customer authentication, cart/order creation, payment capture, provider webhooks, protected downloads, refunds or live payment processing. Do not advertise the store as transactional until these are implemented and end-to-end tested.
 
 ## Local setup
 
-1. Use Python 3.11 or newer.
+1. Use Python 3.12 or newer.
 2. Create a virtual environment and install requirements.
 3. Copy `.env.example` to `.env`.
-4. Set `DATABASE_URL` to the Neon connection string privately. Never commit it.
-5. Run the API with `uvicorn app.main:app --reload`.
+4. Set `DATABASE_URL` and a strong random `ADMIN_API_KEY` privately.
+5. Run `uvicorn app.main:app --reload`.
 
-```bash
-cd store-api
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-cp .env.example .env
-uvicorn app.main:app --reload
-```
-
-Windows activation: `.venv\\Scripts\\activate`.
+Never commit secrets or paste them into chat. Configure secrets in the hosting provider's environment settings.
 
 ## Endpoints
 
 - `GET /` — service identity
 - `GET /health` — process health
 - `GET /ready` — database connectivity check
+- `GET /api/v1/catalog` — public active catalogue
+- `GET /api/v1/admin/products` — protected admin product list
+- `POST /api/v1/admin/products` — protected draft product creation
+- `PATCH /api/v1/admin/products/{id}` — protected product updates
 
-## Database
+Admin requests require `Authorization: Bearer <ADMIN_API_KEY>`. If the key is not configured, admin routes fail closed with HTTP 503. Invalid credentials receive HTTP 401. Do not place the key in public frontend code, browser storage, or Git.
 
-The application uses PostgreSQL through SQLAlchemy. Schema creation is migration-driven; the API deliberately does not create or mutate tables automatically on startup. Alembic migrations will be added before the first database schema rollout.
+## Product publishing policy
 
-## Deployment
-
-Deploy as a separate web service with the repository root directory set to `store-api`. Configure `DATABASE_URL` and `APP_ENV=production` in the hosting provider's secret/environment settings. Do not put secrets in GitHub files, source code, or chat messages.
+Create products as drafts. Complete package QA, documentation, licensing/IP checks, pricing and fulfilment readiness before changing status to `active`. Only active products appear in the public catalogue.
 
 ## Security gates before public commerce
 
-- Add migration-reviewed schema and indexes.
-- Add admin/customer authentication and authorization.
-- Add CSRF/origin protections where applicable, rate limits and audit logs.
-- Integrate a compliant payment provider in sandbox mode.
-- Verify webhook signatures, replay protection and idempotency.
-- Implement order state transitions and reconciliation.
-- Use short-lived signed download links and entitlement checks.
-- Test backups, restore, refunds, failure paths and production configuration.
+- Add customer authentication, authorization, email verification and rate limits.
+- Add order state machine, immutable price snapshots and idempotency.
+- Integrate a compliant payment provider in sandbox mode first.
+- Verify webhook signatures, replay protection and event idempotency.
+- Implement expiring download links and entitlement checks.
+- Verify payout eligibility, refunds, reconciliation, backups and restore.
+- Complete mobile/browser and end-to-end QA.
