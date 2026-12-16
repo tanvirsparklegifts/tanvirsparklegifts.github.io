@@ -159,7 +159,7 @@ A separate compliance-gated collection, not a division. Only verified authorised
 | EA-AI-007 | AI Short-Film Preproduction Pack | Logline, synopsis, character bible, screenplay outline, shot planning and production workflow. | PLANNED — RIGHTS/TOOL REVIEW REQUIRED |
 | EA-AI-008 | AI Marketing & Content Repurposing System | Campaign brief, audience matrix and multi-format content workflow templates. | PLANNED — MODEL DEPENDENCIES TO DOCUMENT |
 | EA-AI-009 | AI Customer Support Knowledge Workflow | FAQ knowledge-base structure, escalation rules, safe response boundaries and QA rubric. | PLANNED — SPECIFICATION ONLY |
-| EA-AI-010 | AI Model Evaluation & Prompt Testing Lab | Reusable evaluation datasets, scoring rubrics, regression checks and model comparison worksheets. | PLANNED — SPECIFICATION ONLY |
+| EA-AI-010 | AI Model Evaluation & Prompt Testing Lab | 25 synthetic prompt test cases, weighted rubric, model comparison/experiment CSVs and responsible-use/evaluation guides. | ACTIVE BUILD — PACKAGE CI PASS; EVALUATION QA PENDING |
 
 ### 04 — EA GAMES & INTERACTIVE
 
