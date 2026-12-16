@@ -21,6 +21,29 @@
 | EA-WEB-002 | E-commerce Website Starter Package | EA DIGITAL | Priority backlog; no release package verified. | Build responsive catalogue and product pages with hosted-checkout integration points; document deployment and security boundaries. |
 | EA-GAME-001 | Interactive Game & Digital Asset Pack | EA GAMES & INTERACTIVE | **Active prototype v0.1.0 created (2026-12-17):** original Neon Memory Grid browser game, 4×4 board, eight pairs, timer/move counter, keyboard-operable cards and responsive UI. Six Node.js game-engine tests passed; HTML structure, local asset and JS syntax checks passed. ZIP SHA-256 `2095d5d244218cf2d41b39164dbf38844b1af55cfe5467181d1f5e4ef60b9f5f`. Not approved for sale. | Cross-browser/device gameplay QA; keyboard/screen-reader review; owner licence approval; preview media; Gumroad upload/re-download and buyer-delivery QA. |
 
+
+## Initial 50-product portfolio baseline — 2026-12-17
+
+The five division pages now each contain a defined ten-product lineup (50 product definitions total). The canonical SKU, short scope and current state for every item are maintained in [DIVISION_CATALOGUE.md](DIVISION_CATALOGUE.md).
+
+| Division | Defined products | Existing verified packages/prototypes included | Remaining items |
+|---|---:|---:|---:|
+| EA DIGITAL | 10 | 5 active engineering builds/release candidates plus 3 paused legacy listings | 2 backlog/specification items |
+| EA CREATIVE | 10 | 1 active build (EA-CRE-001) | 9 planned items |
+| EA AI STUDIO | 10 | 1 active build (EA-AI-001) | 9 planned items |
+| EA GAMES & INTERACTIVE | 10 | 1 active prototype (EA-GAME-001) | 9 planned items |
+| EA NFT & DIGITAL COLLECTIBLES | 10 | 0 | 10 concepts, all compliance-gated |
+| **Total** | **50** | **8 active engineering builds/prototypes + 3 legacy paused listings** | **39 roadmap items, of which 10 are gated concepts** |
+
+**Important distinction:** the 50-product portfolio is a product-definition/catalogue milestone, not 50 completed downloadable packages. Only the previously recorded eight active packages/prototypes have build evidence; the three legacy listings remain unpublished and require rebuild/attachment/delivery QA. All other entries are planned specifications. NFT items cannot accept orders, minting requests or payments before compliance approval.
+
+### Next production sequence
+1. Complete and independently QA the existing active packages before any release approval.
+2. Build remaining EA DIGITAL products first, then EA CREATIVE and EA AI STUDIO in daily batches.
+3. Build playable, tested releases for EA GAMES & INTERACTIVE.
+4. Keep NFT concepts in research/design only until legal, IP, platform and payout eligibility is verified.
+5. Update this register with actual package paths, versions, test evidence, checksums and buyer-delivery evidence as each product is built.
+
 ## Division coverage register
 
 ### EA DIGITAL
