@@ -132,3 +132,31 @@ html{scroll-padding-top:92px}
 @media(max-width:900px){.free-tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.free-tool-grid{grid-template-columns:1fr}.free-tool-card{min-height:190px}}
 
+
+/* Website services and digital gifting collections */
+.offerings-section{background:#F5F7FA;color:#101522;border-top:1px solid #E1E6ED}
+.offerings-section .section-head>p{color:#667184}
+.offering-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.offering-card{padding:24px;background:#fff;border:1px solid #DCE2EA;border-radius:5px;box-shadow:0 12px 30px #10152208}
+.offering-kicker{display:block;font-size:8px;letter-spacing:.16em;font-weight:800;color:#7251B7}
+.offering-art{min-height:185px;margin:18px 0 22px;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:9px;position:relative;overflow:hidden;background:radial-gradient(circle at 82% 18%,#8A2BE255,transparent 32%),linear-gradient(135deg,#0B0D16,#17283A);color:#E5E7EB}
+.offering-art:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #00D9FF66;border-radius:50%;right:-25px;bottom:-70px;box-shadow:0 0 0 18px #00D9FF0D,0 0 0 38px #00D9FF08}
+.offering-art>span{font-size:8px;letter-spacing:.2em;color:#00D9FF}
+.offering-art strong{font:800 27px/1.05 Manrope,sans-serif;letter-spacing:-.04em}
+.offering-art small{font-size:8px;letter-spacing:.13em;color:#B7C1CF}
+.custom-art{background:radial-gradient(circle at 85% 20%,#00D9FF30,transparent 34%),linear-gradient(135deg,#111321,#28203B)}
+.custom-art strong{color:#E5D9FF}
+.offering-card h3,.gift-card-copy h3{font:800 20px/1.25 Manrope,sans-serif;margin:0 0 10px;color:#151B29}
+.offering-card p,.gift-card-copy p{font-size:12px;line-height:1.85;color:#657083;margin:0 0 18px}
+.offering-status{display:inline-block;padding:8px 10px;border:1px solid #D9DDE5;color:#596579;font-size:8px;font-weight:800;letter-spacing:.12em}
+.offering-footnote{font-size:10px;line-height:1.8;color:#778194;margin:16px 0 0}
+.gift-section{background:#fff}
+.gift-card-panel{display:grid;grid-template-columns:minmax(260px,.9fr) 1.1fr;gap:28px;align-items:center;padding:24px;background:#F7F8FB;border:1px solid #E0E5EC}
+.gift-card-visual{min-height:230px;aspect-ratio:1.58/1;padding:24px;position:relative;overflow:hidden;border-radius:8px;background:radial-gradient(circle at 90% 12%,#8A2BE288,transparent 34%),linear-gradient(130deg,#0B0D16,#18283B 65%,#123B49);color:#E5E7EB;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 16px 35px #0B0D1622}
+.gift-card-visual:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #00D9FF77;border-radius:50%;right:-55px;bottom:-90px;box-shadow:0 0 0 18px #00D9FF0C,0 0 0 38px #00D9FF0A}
+.gift-card-visual span{font-size:9px;letter-spacing:.18em;color:#00D9FF}
+.gift-card-visual strong{font:800 clamp(24px,4vw,34px)/1.02 Manrope;letter-spacing:-.04em}
+.gift-card-visual small{font-size:8px;letter-spacing:.14em;color:#AAB6C7}
+.gift-card-visual i{position:absolute;right:22px;top:18px;font:800 30px Manrope;color:#E5E7EB88}
+.gift-card-copy{padding:10px}
+@media(max-width:720px){.offering-grid,.gift-card-panel{grid-template-columns:1fr}.offering-art{min-height:160px}.gift-card-panel{padding:14px}.gift-card-visual{max-width:100%}}
