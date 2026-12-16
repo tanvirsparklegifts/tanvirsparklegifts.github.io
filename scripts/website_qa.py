@@ -66,7 +66,7 @@ def main() -> int:
         if any(part in SKIP_DIRS for part in stylesheet.relative_to(ROOT).parts):
             continue
         css = stylesheet.read_text(encoding="utf-8")
-        for raw_url in re.findall(r"url\\(\\s*['\\\"]?([^)'\"\\s]+)", css, flags=re.IGNORECASE):
+        for raw_url in re.findall(r"""url\(\s*['"]?([^)'"\s]+)""", css, flags=re.IGNORECASE):
             scheme = urlsplit(raw_url).scheme.lower()
             if scheme or raw_url.startswith(("//", "#")):
                 continue
