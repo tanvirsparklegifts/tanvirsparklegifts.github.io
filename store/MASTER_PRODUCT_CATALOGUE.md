@@ -50,7 +50,7 @@ The prices above are the last connected Gumroad catalogue snapshot (2026-12-16),
 
 | Priority | SKU | Product | Division | Release intent |
 |---:|---|---|---|---|
-| 1 | EA-WEB-001 | Premium Business Website Template Pack | EA DIGITAL | **Active build v0.1.0:** three original static template variants; source-level structural and contrast checks passed; cross-browser/device and buyer-delivery QA pending |
+| 1 | EA-WEB-001 | Premium Business Website Template Pack | EA DIGITAL | **Active build v0.1.0:** three original static template variants; source-level structural/contrast checks and four JavaScript behavior tests passed; static PDF layout reviewed; cross-browser/device and buyer-delivery QA pending |
 | 2 | EA-AI-001 | AI Prompt & Workflow Toolkit | EA AI STUDIO | Tested prompts and reusable workflows with clear model/tool requirements |
 | 3 | EA-CRE-001 | Business Branding & Social Media Kit | EA CREATIVE | Editable brand worksheets, social layouts and original design assets |
 | 4 | EA-TRD-002 | Advanced Trading Risk & Journal Toolkit | EA DIGITAL | Risk sizing, journal, fees, R-multiple and performance review |
