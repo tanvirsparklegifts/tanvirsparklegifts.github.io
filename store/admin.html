@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#0B0D16">
+  <title>Store Admin · ELITEAXIS GLOBAL</title>
+  <link rel="stylesheet" href="./assets/admin.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><a href="./" class="brand">ELITEAXIS <span>GLOBAL</span></a><span class="eyebrow">PRIVATE STORE CONSOLE</span></header>
+    <section class="intro"><p class="eyebrow">OPERATIONS / CATALOGUE</p><h1>Store administration</h1><p>Manage draft products for the ELITEAXIS GLOBAL digital storefront.</p></section>
+    <section class="panel auth-panel">
+      <div><h2>Secure connection</h2><p>Enter the server-side admin key. It is held in this page's memory only and is not saved.</p></div>
+      <form id="auth-form"><label for="api-key">Admin API key</label><div class="inline"><input id="api-key" type="password" autocomplete="off" required placeholder="Bearer credential"><button type="submit">Connect</button></div></form>
+      <p id="auth-status" class="status" role="status">Not connected</p>
+    </section>
+    <section id="workspace" hidden>
+      <div class="section-head"><div><p class="eyebrow">CATALOGUE CONTROL</p><h2>Products</h2></div><button id="refresh" class="secondary" type="button">Refresh list</button></div>
+      <div class="panel">
+        <h3>Create a draft product</h3>
+        <form id="product-form" class="product-form">
+          <label>SKU<input name="sku" required maxlength="80" placeholder="EA-API-001"></label>
+          <label>URL slug<input name="slug" required maxlength="160" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" placeholder="fastapi-starter-kit"></label>
+          <label>Product title<input name="title" required maxlength="240" placeholder="FastAPI REST API Starter Kit"></label>
+          <label>Division<select name="division" required><option>EA DIGITAL</option><option>EA CREATIVE</option><option>EA AI STUDIO</option><option>EA GAMES & INTERACTIVE</option><option>EA NFT & DIGITAL COLLECTIBLES</option></select></label>
+          <label>Price<input name="price_amount" type="number" min="0" step="0.01" required value="0.00"></label>
+          <label>Currency<input name="currency" maxlength="3" minlength="3" value="USD" required></label>
+          <label class="wide">Description<textarea name="description" rows="4" maxlength="20000" placeholder="Describe the product and its deliverables."></textarea></label>
+          <div class="wide actions"><button type="submit">Create draft</button><span class="hint">Products are created as drafts. Publishing is deliberately not enabled here.</span></div>
+        </form>
+        <p id="form-status" class="status" role="status"></p>
+      </div>
+      <div class="panel list-panel"><h3>Product inventory</h3><div class="table-wrap"><table><thead><tr><th>Product</th><th>SKU</th><th>Division</th><th>Price</th><th>Status</th></tr></thead><tbody id="products"><tr><td colspan="5">Connect to load products.</td></tr></tbody></table></div></div>
+    </section>
+    <footer>ELITEAXIS GLOBAL · Innovate • Create • Grow</footer>
+  </main>
+  <script src="./assets/admin.js" defer></script>
+</body>
+</html>
