@@ -221,3 +221,15 @@ html{scroll-padding-top:92px}
 .catalogue-group[hidden],.catalogue-group li[hidden]{display:none!important}
 @media(max-width:760px){.catalogue-controls{grid-template-columns:1fr 1fr}.catalogue-results{grid-column:1/-1}}
 @media(max-width:440px){.catalogue-controls{grid-template-columns:1fr}.catalogue-results{grid-column:auto}}
+
+
+/* Expanded ELITEAXIS division system */
+.division.ai-studio{background:linear-gradient(135deg,#172432,#111827)}
+.division.ai-studio .division-symbol,.division.ai-studio .round-arrow{color:#7DEBFF}
+.division.games{background:linear-gradient(135deg,#241B32,#171625)}
+.division.games .division-symbol,.division.games .round-arrow{color:#C5A3FF}
+.division.collectibles{background:linear-gradient(135deg,#25231D,#171923)}
+.division.collectibles .division-symbol,.division.collectibles .round-arrow{color:#E8D7A6}
+.division-grid{align-items:stretch}
+.division{min-width:0}
+@media(max-width:760px){.division-grid{grid-template-columns:1fr}}
