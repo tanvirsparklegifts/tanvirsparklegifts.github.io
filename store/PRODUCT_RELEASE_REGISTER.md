@@ -48,6 +48,28 @@
 ### Gift cards and vouchers
 - Separate compliance-gated collection. No codes or stored-value products until authorised supply, region restrictions, expiry, redemption and fulfilment are verified.
 
+
+## Five-division catalogue coverage — 2026-12-17
+
+Dedicated division landing pages and the division master map have been added:
+- [EA DIGITAL](divisions/ea-digital.html): 5 active builds/release candidates, 3 legacy unpublished products, and EA-WEB-002 priority backlog. Remaining families are explicitly planned.
+- [EA CREATIVE](divisions/ea-creative.html): EA-CRE-001 active build; remaining creative families planned.
+- [EA AI STUDIO](divisions/ea-ai-studio.html): EA-AI-001 active build; model-specific image/video/agent families planned.
+- [EA GAMES & INTERACTIVE](divisions/ea-games-interactive.html): EA-GAME-001 active prototype; remaining game/app/asset families planned.
+- [EA NFT & DIGITAL COLLECTIBLES](divisions/ea-nft-digital-collectibles.html): compliance-gated; no product build or sales.
+
+The canonical category-to-SKU map is [DIVISION_CATALOGUE.md](DIVISION_CATALOGUE.md). Division pages describe scope and roadmap; they do not promote planned items to active builds or change any individual product's release state.
+
+### Division completion status
+
+| Division | Structure and page | Current product coverage | Commercial readiness |
+|---|---|---|---|
+| EA DIGITAL | Catalogue page created | Active builds, legacy paused SKUs and planned families mapped | Not launch-ready; individual product QA/approval pending |
+| EA CREATIVE | Catalogue page created | EA-CRE-001 mapped; planned families documented | Not launch-ready |
+| EA AI STUDIO | Catalogue page created | EA-AI-001 mapped; planned families documented | Not launch-ready |
+| EA GAMES & INTERACTIVE | Catalogue page created | EA-GAME-001 mapped; planned families documented | Not launch-ready |
+| EA NFT & DIGITAL COLLECTIBLES | Catalogue page created | Future families mapped | Compliance-gated; unavailable for purchase |
+
 ## Store and payment controls
 - Website is the catalogue and product-discovery layer.
 - Gumroad remains the hosted checkout and digital-delivery provider.

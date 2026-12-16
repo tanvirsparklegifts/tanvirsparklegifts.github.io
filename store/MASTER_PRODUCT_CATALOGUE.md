@@ -18,6 +18,19 @@ The master brand is ELITEAXIS GLOBAL. The store is organised into five product d
 
 **ELITEAXIS GLOBAL SERVICES** is a separate service line, not a sixth product division: custom websites, web apps, e-commerce catalogues, dashboards, Python/FastAPI backends, REST API integrations, secure webhook implementation and workflow automation.
 
+
+
+## 1A. Dedicated division pages
+
+The storefront now has a dedicated landing page for each approved product division:
+- [EA DIGITAL](divisions/ea-digital.html)
+- [EA CREATIVE](divisions/ea-creative.html)
+- [EA AI STUDIO](divisions/ea-ai-studio.html)
+- [EA GAMES & INTERACTIVE](divisions/ea-games-interactive.html)
+- [EA NFT & DIGITAL COLLECTIBLES](divisions/ea-nft-digital-collectibles.html)
+
+The full family/SKU mapping, roadmap definitions and division-specific release rules are maintained in [DIVISION_CATALOGUE.md](DIVISION_CATALOGUE.md). These pages improve catalogue coverage; they do not change any product's release approval or commercial availability.
+
 ## 2. Product status definitions
 
 - **Unpublished — legacy listing:** removed from sale during pre-launch; must pass package and buyer-delivery QA before any relaunch.
