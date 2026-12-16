@@ -20,7 +20,11 @@ The master brand is ELITEAXIS GLOBAL. The store is organised into five product d
 
 
 
-## 1A. Dedicated division pages
+## 1A. Initial 50-product portfolio
+
+The five dedicated division pages each define ten initial product slots (50 total). The canonical SKU-to-division mapping and verified state are maintained in [DIVISION_CATALOGUE.md](DIVISION_CATALOGUE.md) and [PRODUCT_RELEASE_REGISTER.md](PRODUCT_RELEASE_REGISTER.md). This is a catalogue/product-definition milestone; it does not mean 50 downloadable packages are complete or for sale.
+
+## 1B. Dedicated division pages
 
 The storefront now has a dedicated landing page for each approved product division:
 - [EA DIGITAL](divisions/ea-digital.html)
