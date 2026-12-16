@@ -116,3 +116,18 @@ html{scroll-padding-top:92px}
 /* Gumroad-connected product catalogue */
 .product-bottom .buy-button{padding:11px 13px;gap:8px;font-size:10px;white-space:nowrap}.product-bottom .buy-button:hover{filter:brightness(1.05);transform:translateY(-1px)}.status.available{color:#287A59}.status.available i{background:#35A879;box-shadow:0 0 9px #35A87966}.tracker-visual{background:radial-gradient(circle at 50% 40%,#224C57,#101725 76%)}.portfolio-visual{background:radial-gradient(circle at 50% 45%,#42345D,#171725 78%)}.bot-visual{background:radial-gradient(circle at 50% 40%,#2B4258,#101725 76%)}.tracker-art,.portfolio-art,.bot-art{position:relative;width:70%;max-width:340px;min-height:155px;padding:23px 25px;border:1px solid #547082;background:#0C1421E8;box-shadow:0 18px 50px #0006;display:flex;flex-direction:column;justify-content:center;gap:8px;transform:rotate(-2deg);color:#E5E7EB}.tracker-art>span,.portfolio-art>span,.bot-art>span{font-size:8px;letter-spacing:.2em;color:#00D9FF}.tracker-art strong,.portfolio-art strong,.bot-art strong{font:800 24px/1.05 Manrope;letter-spacing:-.03em}.tracker-art small,.portfolio-art small,.bot-art small{font-size:7px;letter-spacing:.16em;color:#9AA9BA;margin-top:5px}.portfolio-art{border-color:#78639B;transform:rotate(2deg)}.portfolio-art>span{color:#C5A3FF}.portfolio-bars{display:flex;align-items:end;gap:7px;height:25px;margin-top:3px}.portfolio-bars i{width:13%;background:linear-gradient(#B99AFF,#6948A3);border-radius:2px 2px 0 0}.portfolio-bars i:nth-child(1){height:35%}.portfolio-bars i:nth-child(2){height:62%}.portfolio-bars i:nth-child(3){height:48%}.portfolio-bars i:nth-child(4){height:82%}.portfolio-bars i:nth-child(5){height:100%}.bot-art{border-color:#3D7180;transform:rotate(-1deg)}.bot-art>span{color:#7DE4FF}.bot-pulse{position:absolute;right:25px;top:25px;width:38px;height:38px;border:1px solid #00D9FF88;border-radius:50%;box-shadow:0 0 0 8px #00D9FF10,0 0 24px #00D9FF33}@media(max-width:800px){.product-bottom .buy-button{white-space:normal}}
 .product-tool-link{display:inline-block;margin-top:12px;color:#7251B7;font-size:11px;font-weight:700}.product-tool-link:hover{color:#00AFCB}
+
+
+/* Free browser tools catalogue */
+.free-tools{background:#101725;color:#E5E7EB;border-top:1px solid #293548}
+.free-tools .section-head>p{color:#AAB5C5}
+.free-tool-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.free-tool-card{display:flex;flex-direction:column;min-height:230px;padding:22px;border:1px solid #344256;border-radius:4px;background:linear-gradient(145deg,#182538,#101722);transition:transform .2s,border-color .2s}
+.free-tool-card:hover{transform:translateY(-4px);border-color:#00D9FF88}
+.free-tool-card>span{font-size:8px;letter-spacing:.15em;color:#00D9FF}
+.free-tool-card h3{font:700 17px/1.3 Manrope,sans-serif;color:#F2F4F8;margin:22px 0 9px}
+.free-tool-card p{font-size:11px;line-height:1.8;color:#AAB5C5;margin:0 0 20px}
+.free-tool-card>b{margin-top:auto;font-size:8px;letter-spacing:.14em;color:#B99AFF}
+.free-tools-note{font-size:10px;line-height:1.7;color:#8996A9;margin:18px 0 0}
+@media(max-width:900px){.free-tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.free-tool-grid{grid-template-columns:1fr}.free-tool-card{min-height:190px}}
