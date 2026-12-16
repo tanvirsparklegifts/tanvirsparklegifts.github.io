@@ -37,3 +37,50 @@ def test_product_input_rejects_active_on_create(monkeypatch):
     }
     response = client.post("/api/v1/admin/products", json=payload, headers={"Authorization": "Bearer test-secret"})
     assert response.status_code == 422
+
+
+def test_product_patch_cannot_activate_before_release_approval(monkeypatch):
+    from app.routes import admin
+
+    monkeypatch.setattr(admin, "get_settings", lambda: type("Settings", (), {"admin_api_key": "test-secret"})())
+    response = client.patch(
+        "/api/v1/admin/products/1",
+        json={"status": "active"},
+        headers={"Authorization": "Bearer test-secret"},
+    )
+    assert response.status_code == 422
+    assert "release-approval workflow" in response.json()["detail"]
+
+
+def test_product_patch_rejects_explicit_null_values(monkeypatch):
+    from app.routes import admin
+
+    monkeypatch.setattr(admin, "get_settings", lambda: type("Settings", (), {"admin_api_key": "test-secret"})())
+    response = client.patch(
+        "/api/v1/admin/products/1",
+        json={"title": None},
+        headers={"Authorization": "Bearer test-secret"},
+    )
+    assert response.status_code == 422
+    assert response.json()["detail"] == "Null values are not valid product updates"
+
+
+def test_product_create_rejects_unknown_fields(monkeypatch):
+    from app.routes import admin
+
+    monkeypatch.setattr(admin, "get_settings", lambda: type("Settings", (), {"admin_api_key": "test-secret"})())
+    payload = {
+        "sku": "TEST-1",
+        "slug": "test-product",
+        "title": "Test Product",
+        "division": "EA DIGITAL",
+        "price_amount": "9.99",
+        "currency": "USD",
+        "unexpected": "ignored-field",
+    }
+    response = client.post(
+        "/api/v1/admin/products",
+        json=payload,
+        headers={"Authorization": "Bearer test-secret"},
+    )
+    assert response.status_code == 422
