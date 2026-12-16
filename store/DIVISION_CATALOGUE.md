@@ -11,7 +11,7 @@
 | Division | Dedicated page | Primary scope | Current verified build coverage |
 |---|---|---|---|
 | EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001, EA-WEB-002 and EA-BIZ-001 active builds; three legacy listings paused |
-| EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 through EA-CRE-005 active builds |
+| EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 through EA-CRE-006 active builds |
 | EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001 active build |
 | EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001 active prototype |
 | EA NFT & DIGITAL COLLECTIBLES | [Open division page](divisions/ea-nft-digital-collectibles.html) | Original art, limited-edition digital collectibles, metadata and real utility-linked concepts | Compliance-gated; no release build or sales |
@@ -140,7 +140,7 @@ A separate compliance-gated collection, not a division. Only verified authorised
 | EA-CRE-003 | Social Media Content Calendar & Post Templates | 30-day editorial planner, content brief, analytics/campaign templates, caption/publishing guidance and six original editable SVG layouts. | ACTIVE BUILD — PACKAGE CI PASS; VISUAL QA PENDING |
 | EA-CRE-004 | Architecture Portfolio & Project Sheet Pack | Four editable landscape SVG boards, project/drawing/asset CSVs and narrative/export QA guides. | ACTIVE BUILD — PACKAGE CI PASS; VISUAL QA PENDING |
 | EA-CRE-005 | Interior Moodboard & Material Palette Kit | Four editable landscape SVG boards, room brief, material/finish schedule, sample/source register and export guidance. | ACTIVE BUILD — PACKAGE CI PASS; VISUAL QA PENDING |
-| EA-CRE-006 | Business Proposal & Pitch Deck Templates | Client proposal, service scope, project timeline and pitch presentation layouts. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-006 | Business Proposal & Pitch Deck Templates | 10-slide editable PowerPoint generator, scope/timeline/commercial CSV templates and proposal/scope/QA guides. | ACTIVE BUILD — 10-SLIDE PPTX + PACKAGE CI PASS |
 | EA-CRE-007 | Resume, CV & Professional Portfolio Design Pack | ATS-aware CV content layouts plus visual portfolio and project case-study templates. | PLANNED — SPECIFICATION ONLY |
 | EA-CRE-008 | Printable Planner & Productivity Journal | Undated weekly/monthly planners, habit trackers, goal sheets and review pages. | PLANNED — SPECIFICATION ONLY |
 | EA-CRE-009 | Original SVG Icon & Infographic Collection | Consistent editable vector icons, diagram elements and business infographic components. | PLANNED — ORIGINAL-ASSET BUILD REQUIRED |
