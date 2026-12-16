@@ -12,7 +12,7 @@
 |---|---|---|---|
 | EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001, EA-WEB-002 and EA-BIZ-001 active builds; three legacy listings paused |
 | EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 through EA-CRE-010 active builds |
-| EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001 active build |
+| EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001, EA-AI-002 and EA-AI-010 active builds |
 | EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001 active prototype |
 | EA NFT & DIGITAL COLLECTIBLES | [Open division page](divisions/ea-nft-digital-collectibles.html) | Original art, limited-edition digital collectibles, metadata and real utility-linked concepts | Compliance-gated; no release build or sales |
 
@@ -151,7 +151,7 @@ A separate compliance-gated collection, not a division. Only verified authorised
 | SKU | Product | Scope | Verified state |
 |---|---|---|---|
 | EA-AI-001 | AI Prompt & Workflow Toolkit | Twenty vendor-neutral workflows across business, developer, research, creative and productivity use cases. | ACTIVE BUILD — EDITORIAL QA PENDING |
-| EA-AI-002 | AI Business Operations Agent Pack | Reusable agent role cards, task boundaries, handoff rules and business workflow examples. | PLANNED — SPECIFICATION ONLY |
+| EA-AI-002 | AI Business Operations Agent Pack | Ten structured role cards, workflow inventory, task-boundary/escalation matrices and safe implementation guides. | ACTIVE BUILD — PACKAGE CI PASS; SCENARIO QA PENDING |
 | EA-AI-003 | AI Python Developer & Code Review Workflow Pack | Prompt workflows for debugging, test planning, code review and technical documentation. | PLANNED — SPECIFICATION ONLY |
 | EA-AI-004 | AI Research & Fact-Checking Toolkit | Source capture, claim verification, evidence grading and research synthesis workflows. | PLANNED — SPECIFICATION ONLY |
 | EA-AI-005 | AI Image Art-Direction & Prompt Studio | Original prompt frameworks, composition briefs, style controls and image evaluation sheets. | PLANNED — RIGHTS/TOOL REVIEW REQUIRED |
