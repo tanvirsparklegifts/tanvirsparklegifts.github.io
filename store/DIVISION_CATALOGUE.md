@@ -11,7 +11,7 @@
 | Division | Dedicated page | Primary scope | Current verified build coverage |
 |---|---|---|---|
 | EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001, EA-WEB-002 and EA-BIZ-001 active builds; three legacy listings paused |
-| EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 through EA-CRE-008 active builds |
+| EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 through EA-CRE-009 active builds |
 | EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001 active build |
 | EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001 active prototype |
 | EA NFT & DIGITAL COLLECTIBLES | [Open division page](divisions/ea-nft-digital-collectibles.html) | Original art, limited-edition digital collectibles, metadata and real utility-linked concepts | Compliance-gated; no release build or sales |
@@ -143,7 +143,7 @@ A separate compliance-gated collection, not a division. Only verified authorised
 | EA-CRE-006 | Business Proposal & Pitch Deck Templates | 10-slide editable PowerPoint generator, scope/timeline/commercial CSV templates and proposal/scope/QA guides. | ACTIVE BUILD — 10-SLIDE PPTX + PACKAGE CI PASS |
 | EA-CRE-007 | Resume, CV & Professional Portfolio Design Pack | Three editable DOCX templates, application/skills/achievement CSVs and CV/portfolio review guides. | ACTIVE BUILD — DOCX GENERATION + PACKAGE CI PASS |
 | EA-CRE-008 | Printable Planner & Productivity Journal | Four-page printable PDF, editable SVG sheets, task/habit/goal CSV trackers and print QA guide. | ACTIVE BUILD — 4-PAGE PDF + PACKAGE CI PASS |
-| EA-CRE-009 | Original SVG Icon & Infographic Collection | Consistent editable vector icons, diagram elements and business infographic components. | PLANNED — ORIGINAL-ASSET BUILD REQUIRED |
+| EA-CRE-009 | Original SVG Icon & Infographic Collection | 25 editable SVG icons, generated standalone icon set/sprite, four infographic boards and accessibility/style guide. | ACTIVE BUILD — 25 ICONS + PACKAGE CI PASS |
 | EA-CRE-010 | Event Invitation & Celebration Stationery Pack | Editable invitation, menu, welcome sign and event stationery templates. | PLANNED — SPECIFICATION ONLY |
 
 ### 03 — EA AI STUDIO
