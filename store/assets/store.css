@@ -160,3 +160,21 @@ html{scroll-padding-top:92px}
 .gift-card-visual i{position:absolute;right:22px;top:18px;font:800 30px Manrope;color:#E5E7EB88}
 .gift-card-copy{padding:10px}
 @media(max-width:720px){.offering-grid,.gift-card-panel{grid-template-columns:1fr}.offering-art{min-height:160px}.gift-card-panel{padding:14px}.gift-card-visual{max-width:100%}}
+
+/* Transparent upcoming product roadmap */
+.pipeline-section{margin:28px 0 0;padding:28px;background:#F4F6F9;border:1px solid #DDE3EB;border-radius:5px;color:#111827}
+.pipeline-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:18px}
+.pipeline-heading h3{font:800 clamp(22px,3vw,30px)/1.15 Manrope;margin:7px 0 0;color:#111827}
+.pipeline-heading h3 em{font-style:normal;color:#7051B5}
+.pipeline-heading>p{max-width:430px;font-size:11px;line-height:1.8;color:#657083;margin:0}
+.pipeline-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pipeline-card{padding:16px;background:#fff;border:1px solid #E0E5EC;min-height:150px;display:flex;flex-direction:column;align-items:flex-start}
+.pipeline-card>span{font-size:8px;letter-spacing:.11em;color:#7353B8;font-weight:800}
+.pipeline-card h4{font:800 14px/1.35 Manrope;margin:12px 0 7px;color:#182131}
+.pipeline-card p{font-size:10px;line-height:1.65;color:#6B7586;margin:0 0 14px}
+.pipeline-card b{margin-top:auto;font-size:8px;letter-spacing:.12em;color:#737F91}
+.pipeline-card.active{border-color:#00BBD2;box-shadow:inset 3px 0 #00BBD2}
+.pipeline-card.active b{color:#087D8A}
+.pipeline-note{font-size:10px;line-height:1.7;color:#6B7586;margin:16px 0 0}
+@media(max-width:760px){.pipeline-heading{display:block}.pipeline-heading>p{margin-top:12px}.pipeline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pipeline-section{padding:18px}}
+@media(max-width:440px){.pipeline-grid{grid-template-columns:1fr}}
