@@ -111,7 +111,96 @@ Custom websites, landing pages, e-commerce catalogues, web applications, dashboa
 ### Gift cards and vouchers
 A separate compliance-gated collection, not a division. Only verified authorised supply, region, issuer, expiry, redemption restrictions, fulfilment and refund obligations may be listed. No unverified codes or stored-value products.
 
+
+## Initial 50-product portfolio — 2026-12-17
+
+**Portfolio target:** 10 individually defined products in each approved division. This is a controlled initial catalogue baseline, not a statement that all 50 downloadable packages have been built. Existing verified builds retain their recorded status; planned items are specifications/backlog only. NFT concepts remain non-commercial and compliance-gated.
+
+### 01 — EA DIGITAL
+
+| SKU | Product | Scope | Verified state |
+|---|---|---|---|
+| EA-API-001 | Python FastAPI REST API Starter Kit | Typed FastAPI foundation, validation, tests, Docker and setup documentation. | RELEASE CANDIDATE — NOT FOR SALE |
+| EA-API-002 | Payment & Webhook Integration Starter Kit | Sandbox payment-state examples, HMAC verification, idempotency and webhook safety patterns. | CI VERIFIED — NOT FOR SALE |
+| EA-WEB-001 | Premium Business Website Template Pack | Three responsive static business, studio and portfolio website variants. | ACTIVE BUILD — BROWSER QA PENDING |
+| EA-TRD-002 | Advanced Trading Risk & Journal Toolkit | Fee-aware long/short position sizing, trade journal and performance dashboard. | ACTIVE BUILD — FORMULA REVIEW PENDING |
+| EA-AUTO-001 | Business Automation Toolkit | Eight local-first Python utilities for CSV, JSON, file and reporting workflows. | ACTIVE BUILD — CROSS-PLATFORM QA PENDING |
+| EA-FIN-001 | Professional Crypto Portfolio Tracker | Manual holdings, cost basis, allocation and estimated P/L workbook. | LEGACY — UNPUBLISHED; REBUILD/QA REQUIRED |
+| EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | Manual project, wallet-label, gas-fee, claim-window and vesting research tracker. | LEGACY — UNPUBLISHED; REBUILD/QA REQUIRED |
+| EA-TRD-001 | Binance & Bitget Crypto Telegram Signal Bot | Read-only public spot-ticker monitoring and optional Telegram alert source package. | LEGACY — UNPUBLISHED; CLEANUP/QA REQUIRED |
+| EA-WEB-002 | E-commerce Website Starter Package | Responsive storefront, product catalogue, product detail pages and hosted-checkout handoff. | PLANNED — PACKAGE NOT VERIFIED |
+| EA-BIZ-001 | Business Operations & SOP Toolkit | Editable business plan, SOP library, client workflow, KPI and operating review templates. | PLANNED — SPECIFICATION ONLY |
+
+### 02 — EA CREATIVE
+
+| SKU | Product | Scope | Verified state |
+|---|---|---|---|
+| EA-CRE-001 | Business Branding & Social Media Kit | Editable SVG social layouts, brand board, palette tokens and preview assets. | ACTIVE BUILD — CROSS-EDITOR QA PENDING |
+| EA-CRE-002 | Premium Brand Identity Presentation Kit | Brand strategy deck, logo usage pages, typography and colour-system presentation templates. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-003 | Social Media Content Calendar & Post Templates | Editable monthly content planner with post, story and campaign layout templates. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-004 | Architecture Portfolio & Project Sheet Pack | Project boards, plans/elevations presentation sheets and portfolio layouts for architecture work. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-005 | Interior Moodboard & Material Palette Kit | Room concept boards, finish schedules, furniture selections and material comparison sheets. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-006 | Business Proposal & Pitch Deck Templates | Client proposal, service scope, project timeline and pitch presentation layouts. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-007 | Resume, CV & Professional Portfolio Design Pack | ATS-aware CV content layouts plus visual portfolio and project case-study templates. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-008 | Printable Planner & Productivity Journal | Undated weekly/monthly planners, habit trackers, goal sheets and review pages. | PLANNED — SPECIFICATION ONLY |
+| EA-CRE-009 | Original SVG Icon & Infographic Collection | Consistent editable vector icons, diagram elements and business infographic components. | PLANNED — ORIGINAL-ASSET BUILD REQUIRED |
+| EA-CRE-010 | Event Invitation & Celebration Stationery Pack | Editable invitation, menu, welcome sign and event stationery templates. | PLANNED — SPECIFICATION ONLY |
+
+### 03 — EA AI STUDIO
+
+| SKU | Product | Scope | Verified state |
+|---|---|---|---|
+| EA-AI-001 | AI Prompt & Workflow Toolkit | Twenty vendor-neutral workflows across business, developer, research, creative and productivity use cases. | ACTIVE BUILD — EDITORIAL QA PENDING |
+| EA-AI-002 | AI Business Operations Agent Pack | Reusable agent role cards, task boundaries, handoff rules and business workflow examples. | PLANNED — SPECIFICATION ONLY |
+| EA-AI-003 | AI Python Developer & Code Review Workflow Pack | Prompt workflows for debugging, test planning, code review and technical documentation. | PLANNED — SPECIFICATION ONLY |
+| EA-AI-004 | AI Research & Fact-Checking Toolkit | Source capture, claim verification, evidence grading and research synthesis workflows. | PLANNED — SPECIFICATION ONLY |
+| EA-AI-005 | AI Image Art-Direction & Prompt Studio | Original prompt frameworks, composition briefs, style controls and image evaluation sheets. | PLANNED — RIGHTS/TOOL REVIEW REQUIRED |
+| EA-AI-006 | AI Video Storyboard & Shot Planning Kit | Scene breakdowns, shot lists, continuity sheets and video-generation prompt templates. | PLANNED — RIGHTS/TOOL REVIEW REQUIRED |
+| EA-AI-007 | AI Short-Film Preproduction Pack | Logline, synopsis, character bible, screenplay outline, shot planning and production workflow. | PLANNED — RIGHTS/TOOL REVIEW REQUIRED |
+| EA-AI-008 | AI Marketing & Content Repurposing System | Campaign brief, audience matrix and multi-format content workflow templates. | PLANNED — MODEL DEPENDENCIES TO DOCUMENT |
+| EA-AI-009 | AI Customer Support Knowledge Workflow | FAQ knowledge-base structure, escalation rules, safe response boundaries and QA rubric. | PLANNED — SPECIFICATION ONLY |
+| EA-AI-010 | AI Model Evaluation & Prompt Testing Lab | Reusable evaluation datasets, scoring rubrics, regression checks and model comparison worksheets. | PLANNED — SPECIFICATION ONLY |
+
+### 04 — EA GAMES & INTERACTIVE
+
+| SKU | Product | Scope | Verified state |
+|---|---|---|---|
+| EA-GAME-001 | Neon Memory Grid | Original playable browser memory game with 4×4 board, timer, move counter and keyboard-operable cards. | ACTIVE PROTOTYPE — BROWSER QA PENDING |
+| EA-GAME-002 | Cyber Maze Runner | Original browser maze game concept with procedural levels, checkpoints and keyboard/touch controls. | PLANNED — GAME BUILD REQUIRED |
+| EA-GAME-003 | Logic Circuit Puzzle | Interactive logic-puzzle prototype for routing signals through configurable circuit tiles. | PLANNED — GAME BUILD REQUIRED |
+| EA-GAME-004 | Interactive Story: The Last Signal | Branching narrative demo with choice tracking, multiple endings and accessible text presentation. | PLANNED — STORY/BUILD REQUIRED |
+| EA-GAME-005 | 2D Platformer Starter Project | Reusable original platformer foundation with movement, collision, checkpoints and level configuration. | PLANNED — GAME BUILD REQUIRED |
+| EA-GAME-006 | Game UI & HUD Component Pack | Original menus, settings panels, HUD widgets, inventory and responsive interface components. | PLANNED — ORIGINAL-ASSET BUILD REQUIRED |
+| EA-GAME-007 | Indie Game Level Design Workbook | Level flow maps, difficulty curves, encounter planning and playtest feedback templates. | PLANNED — SPECIFICATION ONLY |
+| EA-GAME-008 | Quiz & Learning Game Builder | Configurable quiz-game template with question banks, scoring and local progress tracking. | PLANNED — APP BUILD REQUIRED |
+| EA-GAME-009 | Interactive Product Demo & Presentation Kit | Reusable click-through product demonstrations and interactive presentation scenes. | PLANNED — APP BUILD REQUIRED |
+| EA-GAME-010 | Game QA & Playtest Toolkit | Bug-report templates, compatibility matrix, usability checklist and release test cases. | PLANNED — SPECIFICATION ONLY |
+
+### 05 — EA NFT & DIGITAL COLLECTIBLES
+
+| SKU | Product | Scope | Verified state |
+|---|---|---|---|
+| EA-NFT-001 | Original Generative Geometry Collection | Original geometric artwork concept with documented source files and edition metadata. | COMPLIANCE-GATED — NO MINT/SALE |
+| EA-NFT-002 | Architectural Form Digital Collectibles | Original architecture-inspired abstract collectible art and provenance record concept. | COMPLIANCE-GATED — NO MINT/SALE |
+| EA-NFT-003 | Digital Art Edition & Certificate Pack | Edition numbering, creator statement, certificate and buyer-rights documentation templates. | COMPLIANCE-GATED — DOCUMENTATION CONCEPT ONLY |
+| EA-NFT-004 | Futurist Worlds Collectible Art Series | Original science-fiction environment art concept with creator/IP provenance requirements. | COMPLIANCE-GATED — NO MINT/SALE |
+| EA-NFT-005 | Minimalist Motion Art Collectibles | Original loop-animation collectible concept; media rights and platform compatibility to be verified. | COMPLIANCE-GATED — NO MINT/SALE |
+| EA-NFT-006 | Digital Collectible Metadata Toolkit | Metadata schema, trait definitions, provenance and asset-manifest templates. | COMPLIANCE-GATED — NO MINT/SALE |
+| EA-NFT-007 | Creator Provenance & IP Record Kit | Creator declarations, source-file records, licence tracking and provenance documentation. | COMPLIANCE-GATED — DOCUMENTATION CONCEPT ONLY |
+| EA-NFT-008 | Utility Disclosure & Holder Guide Pack | Plain-language utility, limitations, support and holder-disclosure templates; no speculative claims. | COMPLIANCE-GATED — DOCUMENTATION CONCEPT ONLY |
+| EA-NFT-009 | Limited Edition Collectible Drop Concept | Edition planning, rarity disclosure and fulfilment checklist for a future rights-cleared drop. | COMPLIANCE-GATED — NO MINT/SALE |
+| EA-NFT-010 | Digital Collectible Brand Identity Pack | Original collection identity, visual guidelines and marketplace media concept assets. | COMPLIANCE-GATED — NO MINT/SALE |
+
+### Portfolio controls
+- Total initial product definitions: **50** (10 per division).
+- Existing build packages are counted once and are not duplicated under new SKUs.
+- “Planned — specification only” does not mean a downloadable product exists.
+- No listing is for sale until package, rights/licence, QA, price, hosted delivery, support and release approval are verified.
+- EA NFT & DIGITAL COLLECTIBLES remain unavailable for minting, orders and payments until the full legal, IP, platform and payout gate passes.
+- Gift cards/vouchers and ELITEAXIS GLOBAL SERVICES remain separate from these five divisions.
+
 ## Catalogue and release rules
+
 - The website is the product discovery/catalogue layer. Gumroad remains the hosted checkout and digital-delivery provider.
 - “Planned” means roadmap only. “Active build” means a working package/prototype exists but is not approved for sale. “Compliance-gated” means no order or payment may be accepted.
 - Every product needs versioned files, documentation, manifest, commercial/IP review, security/privacy review where relevant, preview media, price review, tested hosted delivery, support/refund terms and final release approval.
