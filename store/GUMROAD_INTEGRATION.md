@@ -23,15 +23,15 @@ Official Gumroad guidance:
 
 | Product | Gumroad permalink | Price | State |
 |---|---|---:|---|
-| Crypto Airdrop & Wallet Farming Tracker | cmlcim | $4.99 | Published |
-| Professional Crypto Portfolio Tracker | pfgye | $6.99 | Published |
-| Lightweight Binance & Bitget Crypto Telegram Signal Bot (Python) | lldwvb | $7.99 | Published |
+| Crypto Airdrop & Wallet Farming Tracker | cmlcim | $4.99 | Unpublished — pre-launch |
+| Professional Crypto Portfolio Tracker | pfgye | $6.99 | Unpublished — pre-launch |
+| Lightweight Binance & Bitget Crypto Telegram Signal Bot (Python) | lldwvb | $7.99 | Unpublished — pre-launch |
 | Crypto Risk & Position Size Calculator | dspjnw | $9.99 minimum | Unpublished pending file QA |
 | Python FastAPI REST API Starter Kit | EA-API-001 | TBD | Preparing for release |
 
 ## Verified catalogue snapshot — 2026-12-16
 
-The three published product names, USD prices, published flags and canonical URLs above were checked against the connected Gumroad seller catalogue on 2026-12-16. The website cards currently display the matching USD prices. Re-check Gumroad before any price or availability change; this document is a dated snapshot, not a live price feed.
+The three product names, USD prices and canonical URLs were checked against the connected Gumroad seller catalogue on 2026-12-16. All three legacy listings were subsequently unpublished to honour the coordinated pre-launch plan. Re-check Gumroad before any price or availability change; this document is a dated snapshot, not a live price feed.
 
 ## Sale notification and order automation design
 
@@ -55,3 +55,8 @@ Keep all Gumroad tokens and webhook secrets in Render's secret environment setti
 - The website currently does not own customer accounts, orders, payment webhooks or digital entitlements.
 - Gumroad product content and file delivery remain controlled by Gumroad.
 - A working overlay interaction still needs a real browser click-through test on the deployed page.
+
+
+## Coordinated launch pause — 2026-12-16
+
+The three existing Gumroad products (`cmlcim`, `pfgye`, `lldwvb`) were unpublished on 2026-12-16. The website purchase CTAs were removed and changed to pre-launch status. Do not republish any listing until the master catalogue, all product packages, buyer delivery, website QA and launch approval are complete.
