@@ -54,7 +54,7 @@ The prices above are the last connected Gumroad catalogue snapshot (2026-12-16),
 | 2 | EA-AI-001 | AI Prompt & Workflow Toolkit | EA AI STUDIO | **Active build v0.1.0:** 20 vendor-neutral workflows across five categories; package validation passed; editorial/sample-run and buyer-delivery QA pending |
 | 3 | EA-CRE-001 | Business Branding & Social Media Kit | EA CREATIVE | **Active build v0.1.0:** 12 editable SVG social layouts, brand assets and PNG previews; package tests passed; cross-editor and buyer-delivery QA pending |
 | 4 | EA-TRD-002 | Advanced Trading Risk & Journal Toolkit | EA DIGITAL | **Active build v0.1.0:** fee-aware Long/Short risk calculator, 200-row journal and dashboard; formula smoke tests passed; independent review and buyer-delivery QA pending |
-| 5 | EA-AUTO-001 | Business Automation Toolkit | EA DIGITAL | Python utilities, reporting, file and API workflows |
+| 5 | EA-AUTO-001 | Business Automation Toolkit | EA DIGITAL | **Active build v0.1.0:** eight local CSV/JSON/file utilities with preview-first file changes; nine tests and CLI smoke checks passed; cross-platform QA pending |
 | 6 | EA-WEB-002 | E-commerce Website Starter Package | EA DIGITAL | Storefront, catalogue, product pages and hosted-checkout integration points |
 | 7 | EA-GAME-001 | Interactive Game & Digital Asset Pack | EA GAMES & INTERACTIVE | Original playable prototype and reusable assets |
 
