@@ -12,7 +12,7 @@
 |---|---|---|---|
 | EA-FIN-001 | Professional Crypto Portfolio Tracker | Private repository main; v2.1.0 workbook generated; CI passed, SHA-256 verified and sample formulas recalculated in LibreOffice. | Full formula/edge-case review, Excel/LibreOffice compatibility, final licence/support and buyer QA. |
 | EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | Private repository main; v2.1.0 workbook generated; CI passed, SHA-256 verified and sample value/net-estimate formulas recalculated in LibreOffice. | Eligibility, formula-edge-case, compatibility, final licence/support and buyer QA. |
-| EA-TRD-001 | Binance & Bitget Crypto Telegram Signal Bot | Legacy Gumroad listing unpublished. Existing product has eight attachments with mixed legacy/V2 content. | Owner must clean the attachment set in Gumroad; source/requirements review; isolated tests and controlled test-bot QA; buyer archive verification. No trading or withdrawal capability is implied. |
+| EA-TRD-001 | Binance & Bitget Telegram Market Alert Bot (Python) | Private repository main; read-only public-ticker bot v1.0.0 built; CI passed mocked API, threshold-alert and secret-safety tests; customer archive generated. | Live public API/Telegram sandbox test, legacy Gumroad attachment cleanup and final buyer QA. No order, wallet or withdrawal capability. |
 | EA-API-001 | FastAPI REST API Starter Kit | Private repository main; PR #49 packaging correction merged; customer archive inspected and checksum verified; main-branch CI passed. | Dependency licence review, fresh install on supported OS, final commercial licence/support, preview media and buyer-delivery QA. |
 | EA-API-002 | Payment & Webhook Integration Starter Kit | Private repository main; dedicated CI and package artifact verified. Sandbox demonstration only; no live payment processor connection. | Fresh install, dependency/licence review, final customer archive, limitations disclosure, support terms and buyer-delivery QA. |
 | EA-WEB-001 | Premium Business Website Template Pack | Private repository main; three static HTML/CSS templates packaged; CI passed semantic, internal-anchor and responsive-CSS checks. | Browser/device, keyboard/accessibility, content-rights and buyer-delivery QA. |
@@ -25,7 +25,7 @@
 
 | SKU | Product | Current verified state | Remaining before sale |
 |---|---|---|---|
-| EA-CRE-001 | Business Branding & Social Media Kit | Existing v0.1.0 build recorded; source/package reconciliation into private portfolio remains. | Cross-editor, safe-area, font/IP and licence review; preview and buyer QA. |
+| EA-CRE-001 | Business Branding & Social Media Kit | Private repository main; eight original SVG layouts generated; CI/XML validation passed, checksum verified and contact sheet visually reviewed after title-wrap correction. | Cross-editor, print/safe-area, rights and final licence/buyer QA. |
 | EA-CRE-002 | Premium Brand Identity Presentation Kit | Private repository main; PR #17 merged; CI package checksum verified. 12-slide PPTX rendered and visually inspected in LibreOffice. | Font/IP review, PowerPoint/Keynote cross-editor QA, final licence/support and buyer delivery. |
 | EA-CRE-003 | Social Media Content Calendar & Post Templates | Private repository main; PR #18 merged; dedicated and repository CI passed. | Visual/editorial, platform-size, contrast and licence QA. |
 | EA-CRE-004 | Architecture Portfolio & Project Sheet Pack | Private repository main; PR #19 merged; dedicated and repository CI passed. | Vector-editor/print layout, confidentiality and attribution review. |
@@ -40,7 +40,7 @@
 
 | SKU | Product | Current verified state | Remaining before sale |
 |---|---|---|---|
-| EA-AI-001 | AI Prompt & Workflow Toolkit | Existing v0.1.0 build recorded; source/package reconciliation into private portfolio remains. | Editorial review, representative sample runs across model providers, dependency/rights review and buyer QA. |
+| EA-AI-001 | AI Prompt & Workflow Toolkit | Private repository main; 25 structured prompts and 10 workflow blueprints; schema/uniqueness CI and package checksum passed. | Representative model-provider sample runs, editorial, privacy/rights and buyer QA. |
 | EA-AI-002 | AI Business Operations Agent Pack | Private repository main; PR #28 merged; dedicated and repository CI passed. | Role-boundary, escalation, injection and human-review scenarios; final licence/support and buyer QA. |
 | EA-AI-003 | AI Python Developer & Code Review Workflow Pack | Private repository main; PR #31 merged; dedicated and repository CI passed. | Editorial/sample-run evaluation, safety and defensive-use review, final licence and buyer QA. |
 | EA-AI-004 | AI Research & Fact-Checking Toolkit | Private repository main; PR #32 merged; dedicated and repository CI passed. | Source-quality, citation, counterevidence and sample-run review; licence and buyer QA. |
@@ -55,7 +55,7 @@
 
 | SKU | Product | Current verified state | Remaining before sale |
 |---|---|---|---|
-| EA-GAME-001 | Neon Memory Grid | Existing v0.1.0 prototype recorded; source reconciliation remains. | Manual browser/device, keyboard, touch and accessibility QA. |
+| EA-GAME-001 | Neon Memory Grid | Private repository main; playable 4×4 memory game packaged; browser gameplay, match/mismatch, scoring, mobile layout and WCAG 2.1 A/AA scan passed with zero violations. | Additional device/browser spot checks and final content/licence/buyer QA. |
 | EA-GAME-002 | Cyber Maze Runner | Private repository main; PR #39 merged; dedicated prototype and repository CI passed. | Gameplay solvability, keyboard/touch, browser/device and accessibility QA. |
 | EA-GAME-003 | Logic Circuit Puzzle | Private repository main; PR #40 merged; dedicated prototype and repository CI passed. | Manual puzzle-solvability and gameplay QA. |
 | EA-GAME-004 | Interactive Story: The Last Signal | Private repository main; PR #41 merged; dedicated story and repository CI passed. | Browser, accessibility, narrative continuity and content review. |
@@ -77,7 +77,7 @@ Additional AI candidate PRs outside the initial 40-SKU map were closed as deferr
 - Four-division navigation and catalogue cleanup are in storefront PR #6; the PR remains open/draft.
 - Architecture-led homepage narrative and five-stage product engineering method are implemented on the PR branch.
 - Static website QA passed on the corrected branch.
-- Chromium desktop/mobile and axe accessibility checks have been added to CI. The first browser run exposed a Playwright context setup error; that test harness has been corrected and the rerun is being verified.
+- Chromium desktop/mobile browser QA passed on the corrected PR branch: four divisions and four collection cards render, five-stage method section renders, no horizontal overflow, no browser console/page errors, and axe reported zero WCAG 2.1 A/AA violations. Desktop/mobile screenshots and QA JSON were retained as a CI artifact.
 - No production Pages merge/publication or checkout enablement has occurred.
 
 ## Universal release gates
