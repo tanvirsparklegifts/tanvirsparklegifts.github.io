@@ -12,7 +12,7 @@
 |---|---|---|---|
 | EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001, EA-WEB-002 and EA-BIZ-001 active builds; three legacy listings paused |
 | EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 through EA-CRE-010 active builds |
-| EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001, EA-AI-002, EA-AI-007, EA-AI-008, EA-AI-009 and EA-AI-010 active build candidates; EA-AI-003–006 and EA-AI-011 drafts/QA underway |
+| EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001–010 have active draft builds/candidates with different QA stages; EA-AI-011 is a separate draft candidate. None is approved for sale. |
 | EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001 through EA-GAME-008 active prototypes |
 | EA NFT & DIGITAL COLLECTIBLES | [Open division page](divisions/ea-nft-digital-collectibles.html) | Original art, limited-edition digital collectibles, metadata and real utility-linked concepts | Compliance-gated; no release build or sales |
 
@@ -152,12 +152,12 @@ A separate compliance-gated collection, not a division. Only verified authorised
 |---|---|---|---|
 | EA-AI-001 | AI Prompt & Workflow Toolkit | Twenty vendor-neutral workflows across business, developer, research, creative and productivity use cases. | ACTIVE BUILD — EDITORIAL QA PENDING |
 | EA-AI-002 | AI Business Operations Agent Pack | Ten structured role cards, workflow inventory, task-boundary/escalation matrices and safe implementation guides. | ACTIVE BUILD — PACKAGE CI PASS; SCENARIO QA PENDING |
-| EA-AI-003 | AI Python Developer & Code Review Workflow Pack | Prompt workflows for debugging, test planning, code review and technical documentation. | PLANNED — SPECIFICATION ONLY |
-| EA-AI-004 | AI Research & Fact-Checking Toolkit | Source capture, claim verification, evidence grading and research synthesis workflows. | PLANNED — SPECIFICATION ONLY |
-| EA-AI-005 | AI Image Art-Direction & Prompt Studio | Original prompt frameworks, composition briefs, style controls and image evaluation sheets. | PLANNED — RIGHTS/TOOL REVIEW REQUIRED |
-| EA-AI-006 | AI Video Storyboard & Shot Planning Kit | Scene breakdowns, shot lists, continuity sheets and video-generation prompt templates. | PLANNED — RIGHTS/TOOL REVIEW REQUIRED |
-| EA-AI-007 | AI Short-Film Preproduction Pack | Logline, synopsis, character bible, screenplay outline, shot planning and production workflow. | PLANNED — RIGHTS/TOOL REVIEW REQUIRED |
-| EA-AI-008 | AI Marketing & Content Repurposing System | Campaign brief, audience matrix and multi-format content workflow templates. | PLANNED — MODEL DEPENDENCIES TO DOCUMENT |
+| EA-AI-003 | AI Python Developer & Code Review Workflow Pack | Prompt workflows for debugging, test planning, code review and technical documentation. | ACTIVE DRAFT BUILD — DEDICATED CI + REPOSITORY CI PASS; EDITORIAL QA PENDING |
+| EA-AI-004 | AI Research & Fact-Checking Toolkit | Source capture, claim verification, evidence grading and research synthesis workflows. | ACTIVE DRAFT BUILD — DEDICATED CI + REPOSITORY CI PASS; EDITORIAL QA PENDING |
+| EA-AI-005 | AI Image Art-Direction & Prompt Studio | Original prompt frameworks, composition briefs, style controls and image evaluation sheets. | ACTIVE DRAFT BUILD — DEDICATED CI + REPOSITORY CI PASS; RIGHTS/TOOL + EDITORIAL QA PENDING |
+| EA-AI-006 | AI Video Storyboard & Shot Planning Kit | Scene breakdowns, shot lists, continuity sheets and video-generation prompt templates. | ACTIVE DRAFT BUILD — DEDICATED CI + REPOSITORY CI PASS; RIGHTS/TOOL + EDITORIAL QA PENDING |
+| EA-AI-007 | AI Short-Film Preproduction Pack | Logline, synopsis, character bible, screenplay outline, shot planning and production workflow. | ACTIVE DRAFT BUILD — REPOSITORY CI PASS; ORIGINALITY/EDITORIAL QA PENDING |
+| EA-AI-008 | AI Marketing & Content Repurposing System | Campaign brief, audience matrix and multi-format content workflow templates. | ACTIVE DRAFT BUILD — REPOSITORY CI PASS; EDITORIAL QA PENDING |
 | EA-AI-009 | AI Customer Support Knowledge Workflow | FAQ knowledge-base structure, escalation rules, safe response boundaries and QA rubric. | ACTIVE BUILD — PRIVATE PR #37; CI PASSED; EDITORIAL QA PENDING |
 | EA-AI-010 | AI Model Evaluation & Prompt Testing Lab | 25 synthetic prompt test cases, weighted rubric, model comparison/experiment CSVs and responsible-use/evaluation guides. | ACTIVE BUILD — PACKAGE CI PASS; EVALUATION QA PENDING |
 
