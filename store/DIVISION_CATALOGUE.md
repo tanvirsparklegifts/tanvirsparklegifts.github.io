@@ -23,14 +23,14 @@ ELITEAXIS GLOBAL is the master brand. Four specialist divisions share one design
 
 | SKU | Product | Verified state |
 |---|---|---|
-| EA-FIN-001 | Professional Crypto Portfolio Tracker | Legacy Gumroad listing unpublished; V2 workbook exists in Library; workbook formula, compatibility, archive and buyer-delivery QA still required. |
-| EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | Legacy Gumroad listing unpublished; V2 workbook exists in Library; formula, dropdown, date and buyer-delivery QA still required. |
+| EA-FIN-001 | Professional Crypto Portfolio Tracker | Private repository main; v2.1.0 workbook generated; CI passed, SHA-256 verified and sample formulas recalculated successfully in LibreOffice. Full compatibility, edge-case and buyer-delivery QA remain. |
+| EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | Private repository main; v2.1.0 workbook generated; CI passed, SHA-256 verified and sample value/net-estimate formulas recalculated in LibreOffice. Eligibility, formula-edge-case and buyer-delivery QA remain. |
 | EA-TRD-001 | Binance & Bitget Crypto Telegram Signal Bot | Legacy Gumroad listing unpublished; attachment set needs cleanup in Gumroad; isolated source and controlled bot QA required. |
 | EA-API-001 | FastAPI REST API Starter Kit | Private repository main; package archive and checksum verified; engineering CI passed. Commercial licence, clean-install and buyer QA remain. |
 | EA-API-002 | Payment & Webhook Integration Starter Kit | Private repository main; sandbox-only; dedicated CI and archive/checksum passed. No live payment processor integration is claimed. |
-| EA-WEB-001 | Premium Business Website Template Pack | Existing v0.1.0 build recorded in release register; source package still needs reconciliation into the private portfolio repository and cross-browser/buyer QA. |
-| EA-TRD-002 | Advanced Trading Risk & Journal Toolkit | Existing v0.1.0 workbook build recorded; independent formula/edge-case and compatibility QA plus source/archive reconciliation remain. |
-| EA-AUTO-001 | Business Automation Toolkit | Existing v0.1.0 Python build recorded; cross-platform QA and source/archive reconciliation remain. |
+| EA-WEB-001 | Premium Business Website Template Pack | Private repository main; three static HTML/CSS templates packaged; CI passed semantic, internal-anchor and responsive-CSS checks. Browser/device, content-rights and buyer-delivery QA remain. |
+| EA-TRD-002 | Advanced Trading Risk & Journal Toolkit | Private repository main; v1.0.0 workbook generated; CI passed and sample position-size, reward/risk, Long P/L and R-multiple formulas recalculated in LibreOffice. Edge-case and buyer-delivery QA remain. |
+| EA-AUTO-001 | Business Automation Toolkit | Private repository main; local-first Python CLI package built; CI passed safety and behavior tests; SHA-256 verified. Cross-platform/manual user QA and buyer-delivery review remain. |
 | EA-WEB-002 | E-commerce Website Starter Package | Private repository main; dedicated CI and Chromium/Firefox/WebKit plus automated axe checks recorded on the product PR. Manual accessibility and buyer-delivery QA remain. |
 | EA-BIZ-001 | Business Operations & SOP Toolkit | Private repository main; package CI passed. Editorial, spreadsheet and buyer-delivery QA remain. |
 
