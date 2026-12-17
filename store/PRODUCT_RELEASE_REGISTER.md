@@ -74,11 +74,11 @@ Additional AI candidate PRs outside the initial 40-SKU map were closed as deferr
 
 ## Storefront status
 
-- Four-division navigation and catalogue cleanup are in storefront PR #6; the PR remains open/draft.
-- Architecture-led homepage narrative and five-stage product engineering method are implemented on the PR branch.
-- Static website QA passed on the corrected branch.
-- Chromium desktop/mobile browser QA passed on the corrected PR branch: four divisions and four collection cards render, five-stage method section renders, no horizontal overflow, no browser console/page errors, and axe reported zero WCAG 2.1 A/AA violations. Desktop/mobile screenshots and QA JSON were retained as a CI artifact.
-- No production Pages merge/publication or checkout enablement has occurred.
+- Four-division storefront update PR #6 is squash-merged to `main` as commit `c4b927c42625e7fdb1ceaf1c12cc05af3176f329`.
+- Architecture-led homepage narrative and five-stage product engineering method are published through GitHub Pages.
+- PR-branch Chromium desktop/mobile browser QA run `50075085970` passed: four divisions/cards render, five-stage method renders, no horizontal overflow, no browser console/page errors, and axe reported zero WCAG 2.1 A/AA violations. Screenshots and QA JSON were retained as a CI artifact.
+- Post-merge main Website QA run `50077310856` and GitHub Pages deployment run `50077308450` both completed successfully.
+- Production storefront update is deployed; checkout and sales remain disabled pending per-product release gates and separate owner launch approval.
 
 ## Universal release gates
 
