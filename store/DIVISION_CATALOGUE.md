@@ -133,6 +133,20 @@ No minting, sale, listing, order collection or investment-return language until 
 
 Current state: **compliance-gated; no product is available for purchase.**
 
+### Initial ten SKU concepts — all compliance-gated
+- EA-NFT-001 — Original Generative Geometry Collection (art concept; creator/IP provenance and platform review required).
+- EA-NFT-002 — Architectural Form Digital Collectibles (art concept; creator/IP provenance and platform review required).
+- EA-NFT-003 — Digital Art Edition & Certificate Pack (documentation concept only; rights and consumer-disclosure review required).
+- EA-NFT-004 — Futurist Worlds Collectible Art Series (art concept; originality and rights review required).
+- EA-NFT-005 — Minimalist Motion Art Collectibles (motion-art concept; media rights and platform compatibility required).
+- EA-NFT-006 — Digital Collectible Metadata Toolkit (metadata concept; platform schema and provenance review required).
+- EA-NFT-007 — Creator Provenance & IP Record Kit (documentation concept only; legal wording and evidentiary scope review required).
+- EA-NFT-008 — Utility Disclosure & Holder Guide Pack (documentation concept only; no utility promise until a deliverable utility exists).
+- EA-NFT-009 — Limited Edition Collectible Drop Concept (planning concept; edition, fulfilment and platform controls required).
+- EA-NFT-010 — Digital Collectible Brand Identity Pack (design concept; asset rights and marketplace media rules required).
+
+No SKU has a release build. Do not mint, list, accept orders or collect payments until every applicable legal, rights, platform, payout and fulfilment gate is evidenced.
+
 ## Separate business lines — not additional divisions
 
 ### ELITEAXIS GLOBAL SERVICES
