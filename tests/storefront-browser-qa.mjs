@@ -75,8 +75,10 @@ try {
   check(mobile.divisionCards === 4 && mobile.collectionCards === 4, "All four divisions and collections remain available on mobile");
   await page.screenshot({ path: "test-results/storefront-mobile.png", fullPage: true });
 
-  await page.locator('a[href="#architecture-method"]').first().click();
-  check(new URL(page.url()).hash === "#architecture-method", "Method navigation reaches the architecture section");
+  await page.locator(".menu-toggle").click();
+  check(await page.locator(".nav-links").evaluate(el => el.classList.contains("open")), "Mobile navigation opens from the menu control");
+  await page.locator('.nav-links a[href="#architecture-method"]').click();
+  check(new URL(page.url()).hash === "#architecture-method", "Mobile method navigation reaches the architecture section");
   check(consoleErrors.length === 0, "No browser console errors");
   check(pageErrors.length === 0, "No uncaught browser JavaScript errors");
 
