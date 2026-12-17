@@ -10,10 +10,9 @@
 
 ## Website integration
 
-The public storefront loads Gumroad's official overlay script once:
-`https://gumroad.com/js/gumroad.js`
+**Pre-launch state:** the website currently has no external Gumroad product/checkout links and does not load the Gumroad overlay script. The marketplace section is informational only and states that checkout will open after all five divisions pass release review. This prevents accidental purchase attempts while products are being completed.
 
-Product purchase links point to the creator's canonical Gumroad product URLs. The page uses custom ELITEAXIS-styled links, with the Gumroad product page as the fallback destination if the overlay cannot load.
+At the coordinated launch, add each approved product's canonical Gumroad URL and enable the official overlay script only after its buyer-delivery test succeeds. Keep a direct product-page fallback if the overlay cannot load.
 
 Official Gumroad guidance:
 - https://gumroad.com/help/article/44-build-gumroad-into-your-website
@@ -59,4 +58,4 @@ Keep all Gumroad tokens and webhook secrets in Render's secret environment setti
 
 ## Coordinated launch pause — 2026-12-16
 
-The three existing Gumroad products (`cmlcim`, `pfgye`, `lldwvb`) were unpublished on 2026-12-16. The website purchase CTAs were removed and changed to pre-launch status. Do not republish any listing until the master catalogue, all product packages, buyer delivery, website QA and launch approval are complete.
+The three existing Gumroad products (`cmlcim`, `pfgye`, `lldwvb`) were verified unpublished on 2026-12-17. External Gumroad shop/product links and the overlay script are disabled on the website during pre-launch. Do not republish any listing or enable checkout until all five divisions are complete, every offered product passes its package/licence/delivery QA, the website release review passes, and the coordinated launch is explicitly approved.
