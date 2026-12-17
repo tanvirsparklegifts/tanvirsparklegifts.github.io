@@ -49,7 +49,7 @@
   ];
   const isBangla = s => /[\u0980-\u09FF]/.test(s) || /\b(ami|amar|kivabe|koto|ki|chai|lagbe|korbo|hobe|ache|nai|pabo|kinbo|dam|taka|help|dorkar)\b/i.test(s);
   const launcher = document.createElement("button");
-  launcher.id = "ea-support-launcher"; launcher.type = "button"; launcher.setAttribute("aria-labelledby", "ea-support-launch-text"); launcher.setAttribute("aria-expanded", "false");
+  launcher.id = "ea-support-launcher"; launcher.type = "button"; launcher.setAttribute("aria-label", "EA Need help? Open ELITEAXIS support assistant"); launcher.setAttribute("aria-expanded", "false");
   launcher.innerHTML = '<span class="ea-support-orb" aria-hidden="true">EA</span><span id="ea-support-launch-text" class="ea-support-launch-text">Need help?</span>';
   const panel = document.createElement("section");
   panel.id = "ea-support-panel"; panel.className = "ea-support-panel"; panel.hidden = true; panel.setAttribute("role", "dialog"); panel.setAttribute("aria-label", "ELITEAXIS support assistant");
