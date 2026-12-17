@@ -299,3 +299,29 @@ section[id]{scroll-margin-top:104px}
 .catalogue-service{background:linear-gradient(120deg,#172437,#211A35);border:1px solid #3C4C63;border-radius:5px}.catalogue-service h4{color:#F2F6FC}.catalogue-service p{color:#B0BDCF}.catalogue-service .eyebrow{color:#8AEAFF}
 .pipeline-section{background:linear-gradient(145deg,#172235,#101722);border:1px solid #34445A;border-radius:6px;color:#E7EDF6;box-shadow:0 18px 45px #0002}.pipeline-heading h3{color:#F2F6FC}.pipeline-heading h3 em{background:linear-gradient(90deg,#00D9FF,#B99AFF);-webkit-background-clip:text;background-clip:text;color:transparent}.pipeline-heading>p,.pipeline-note{color:#AAB8CC}.pipeline-card{background:linear-gradient(145deg,#1C2A3E,#121A27);border:1px solid #34445A;color:#E5EDF7}.pipeline-card>span{color:#83E9F6}.pipeline-card h4{color:#F1F5FA}.pipeline-card p{color:#AAB8CC}.pipeline-card b{color:#B7C3D5}.pipeline-card.active{border-color:#00D9FF;box-shadow:inset 3px 0 #00D9FF,0 0 20px #00D9FF08}.pipeline-card.active b{color:#7BEAF6}
 @media(prefers-reduced-motion:reduce){.catalogue-store-link,.catalogue-service>a{transition:none}}
+
+/* ELITEAXIS GLOBAL — unified premium dark storefront skin */
+:root{--paper:#0B0D16;--darktext:#E5E7EB;--muted:#AAB4C4;--line:#293244}
+body{background:#0B0D16;color:#E5E7EB}
+.intro{background:#0B0D16;color:#E5E7EB}
+.intro>p{color:#AAB4C4}
+.intro h2 em,.section-head h2 em{background:linear-gradient(100deg,#00D9FF,#B99AFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.shop-section,.all-products-section,.pipeline-section,.free-tools,.offerings-section{background:linear-gradient(145deg,#0B0D16,#111827 58%,#171328);color:#E5E7EB}
+.shop-section .section-head>p,.catalogue-title p,.pipeline-heading>p,.free-tools .section-head>p,.offerings-section .section-head>p{color:#AAB4C4}
+.product-card,.catalogue-group,.pipeline-card,.offering-card,.free-tool-card{background:linear-gradient(150deg,#192235,#111824 72%);border-color:#303A4C;color:#E5E7EB;box-shadow:0 12px 35px #0002}
+.product-info h3,.product-info .price,.catalogue-group h4,.catalogue-group ul li>span,.pipeline-card h4,.offering-card h3,.free-tool-card h3{color:#F3F5F8}
+.product-info>p,.catalogue-group ul li small,.catalogue-foot,.pipeline-card p,.offering-card p,.free-tool-card p{color:#AAB4C4}
+.product-meta,.status,.catalogue-count,.catalogue-group-head,.pipeline-card>b,.offering-status{color:#AAB4C4}
+.product-bottom{border-top-color:#303A4C}
+.catalogue-controls{background:#151D2B;border:1px solid #303A4C;border-radius:4px;color:#E5E7EB}
+.catalogue-search-field,.catalogue-filter-field{color:#AAB4C4}
+.catalogue-controls input,.catalogue-controls select{background:#0B0D16!important;color:#E5E7EB!important;border:1px solid #39465A!important;border-radius:3px}
+.catalogue-controls input::placeholder{color:#77869A}
+.catalogue-note{background:#151D2B;border-color:#303A4C}.catalogue-note p{color:#AAB4C4}.catalogue-note strong{color:#F3F5F8}
+.catalogue-status-legend span{border:1px solid #39465A;background:#151D2B;color:#DCE4EF}
+.catalogue-service{background:linear-gradient(120deg,#17283A,#171328);border:1px solid #303A4C;color:#E5E7EB}
+.catalogue-service p{color:#AAB4C4}
+.trust-strip{background:#111827;border-color:#293244}.trust-grid div{color:#AAB4C4}
+.services{background:linear-gradient(135deg,#111827,#171328)}
+.about,.support,.legal,.all-products-section .catalogue-title{color:#E5E7EB}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
