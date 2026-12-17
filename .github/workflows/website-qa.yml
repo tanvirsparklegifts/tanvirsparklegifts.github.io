@@ -21,6 +21,7 @@ on:
       - "store/**"
       - "tools.html"
       - "scripts/website_qa.py"
+      - "tests/**"
       - ".github/workflows/website-qa.yml"
 
 jobs:
