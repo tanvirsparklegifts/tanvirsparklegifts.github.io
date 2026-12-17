@@ -25,7 +25,7 @@ ELITEAXIS GLOBAL is the master brand. Four specialist divisions share one design
 |---|---|---|
 | EA-FIN-001 | Professional Crypto Portfolio Tracker | Private repository main; v2.1.0 workbook generated; CI passed, SHA-256 verified and sample formulas recalculated successfully in LibreOffice. Full compatibility, edge-case and buyer-delivery QA remain. |
 | EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker | Private repository main; v2.1.0 workbook generated; CI passed, SHA-256 verified and sample value/net-estimate formulas recalculated in LibreOffice. Eligibility, formula-edge-case and buyer-delivery QA remain. |
-| EA-TRD-001 | Binance & Bitget Crypto Telegram Signal Bot | Legacy Gumroad listing unpublished; attachment set needs cleanup in Gumroad; isolated source and controlled bot QA required. |
+| EA-TRD-001 | Binance & Bitget Telegram Market Alert Bot (Python) | Private repository main; read-only public-ticker bot v1.0.0 built; CI passed mocked API, threshold-alert and secret-safety tests; customer archive generated. | Live public API/Telegram sandbox test, legacy Gumroad attachment cleanup and final buyer QA remain. |
 | EA-API-001 | FastAPI REST API Starter Kit | Private repository main; package archive and checksum verified; engineering CI passed. Commercial licence, clean-install and buyer QA remain. |
 | EA-API-002 | Payment & Webhook Integration Starter Kit | Private repository main; sandbox-only; dedicated CI and archive/checksum passed. No live payment processor integration is claimed. |
 | EA-WEB-001 | Premium Business Website Template Pack | Private repository main; three static HTML/CSS templates packaged; CI passed semantic, internal-anchor and responsive-CSS checks. Browser/device, content-rights and buyer-delivery QA remain. |
@@ -40,7 +40,7 @@ ELITEAXIS GLOBAL is the master brand. Four specialist divisions share one design
 
 | SKU | Product | Verified state |
 |---|---|---|
-| EA-CRE-001 | Business Branding & Social Media Kit | Existing v0.1.0 build recorded; cross-editor, safe-area and licence QA plus source reconciliation remain. |
+| EA-CRE-001 | Business Branding & Social Media Kit | Private repository main; eight original SVG layouts generated; CI/XML validation passed, checksum verified and contact sheet visually reviewed with title-wrap correction. | Cross-editor, print/safe-area, rights and final licence/buyer QA remain. |
 | EA-CRE-002 | Premium Brand Identity Presentation Kit | Private repository main; 12-slide PPTX package checksum verified and visually inspected; font/IP and cross-editor QA remain. |
 | EA-CRE-003 | Social Media Content Calendar & Post Templates | Private repository main; dedicated package CI passed; visual/editorial and buyer QA remain. |
 | EA-CRE-004 | Architecture Portfolio & Project Sheet Pack | Private repository main; dedicated package CI passed; vector-editor, print and confidentiality QA remain. |
@@ -57,7 +57,7 @@ ELITEAXIS GLOBAL is the master brand. Four specialist divisions share one design
 
 | SKU | Product | Verified state |
 |---|---|---|
-| EA-AI-001 | AI Prompt & Workflow Toolkit | Existing v0.1.0 build recorded; editorial/sample-run QA and source reconciliation remain. |
+| EA-AI-001 | AI Prompt & Workflow Toolkit | Private repository main; 25 structured prompts and 10 workflow blueprints; schema/uniqueness CI and package checksum passed. | Representative model-provider sample runs, editorial, privacy/rights and buyer QA remain. |
 | EA-AI-002 | AI Business Operations Agent Pack | Private repository main; package CI passed. Role-boundary, escalation and human-review scenario QA remains. |
 | EA-AI-003 | AI Python Developer & Code Review Workflow Pack | Private repository main; dedicated and repository CI passed; editorial/sample-run QA remains. |
 | EA-AI-004 | AI Research & Fact-Checking Toolkit | Private repository main; dedicated and repository CI passed; evidence-quality/sample-run QA remains. |
@@ -74,7 +74,7 @@ ELITEAXIS GLOBAL is the master brand. Four specialist divisions share one design
 
 | SKU | Product | Verified state |
 |---|---|---|
-| EA-GAME-001 | Neon Memory Grid | Existing v0.1.0 prototype recorded; manual browser/device and accessibility QA plus source reconciliation remain. |
+| EA-GAME-001 | Neon Memory Grid | Private repository main; playable 4×4 memory game packaged; browser gameplay, mismatch/match, scoring, mobile layout and WCAG 2.1 A/AA scan passed with zero violations. | Additional device/browser spot checks and final content/licence/buyer QA remain. |
 | EA-GAME-002 | Cyber Maze Runner | Private repository main; dedicated prototype and repository CI passed; gameplay/browser/device QA remains. |
 | EA-GAME-003 | Logic Circuit Puzzle | Private repository main; dedicated prototype and repository CI passed; solvability/gameplay QA remains. |
 | EA-GAME-004 | Interactive Story: The Last Signal | Private repository main; story validation and repository CI passed; content, browser and accessibility QA remain. |
