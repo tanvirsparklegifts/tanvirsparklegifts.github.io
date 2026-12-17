@@ -159,7 +159,7 @@ A separate compliance-gated collection, not a division. Only verified authorised
 | EA-AI-007 | AI Short-Film Preproduction Pack | Logline, synopsis, character bible, screenplay outline, shot planning and production workflow. | ACTIVE DRAFT BUILD — REPOSITORY CI PASS; ORIGINALITY/EDITORIAL QA PENDING |
 | EA-AI-008 | AI Marketing & Content Repurposing System | Campaign brief, audience matrix and multi-format content workflow templates. | ACTIVE DRAFT BUILD — REPOSITORY CI PASS; EDITORIAL QA PENDING |
 | EA-AI-009 | AI Customer Support Knowledge Workflow | FAQ knowledge-base structure, escalation rules, safe response boundaries and QA rubric. | ACTIVE BUILD — PRIVATE PR #37; CI PASSED; EDITORIAL QA PENDING |
-| EA-AI-010 | AI Model Evaluation & Prompt Testing Lab | 25 synthetic prompt test cases, weighted rubric, model comparison/experiment CSVs and responsible-use/evaluation guides. | ACTIVE BUILD — PACKAGE CI PASS; EVALUATION QA PENDING |
+| EA-AI-010 | AI Model Evaluation & Prompt Testing Lab | 25 synthetic prompt test cases, weighted rubric, model comparison/experiment CSVs and responsible-use/evaluation guides. | PLANNED — CANONICAL BUILD NOT YET VERIFIED |
 
 ### 04 — EA GAMES & INTERACTIVE
 
