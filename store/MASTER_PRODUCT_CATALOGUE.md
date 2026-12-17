@@ -24,7 +24,7 @@ The initial catalogue is exactly 40 products: 10 canonical SKUs per division. A 
 |---|---|
 | EA-FIN-001 | Professional Crypto Portfolio Tracker |
 | EA-WEB3-001 | Crypto Airdrop & Wallet Farming Tracker |
-| EA-TRD-001 | Binance & Bitget Crypto Telegram Signal Bot |
+| EA-TRD-001 | Binance & Bitget Telegram Market Alert Bot |
 | EA-API-001 | FastAPI REST API Starter Kit |
 | EA-API-002 | Payment & Webhook Integration Starter Kit |
 | EA-WEB-001 | Premium Business Website Template Pack |
