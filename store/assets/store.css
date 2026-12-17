@@ -329,3 +329,30 @@ body{background:#0B0D16;color:#E5E7EB}
 /* WCAG contrast refinements for the dark storefront */
 .intro .eyebrow.dark{color:#00D9FF}
 .trust-grid div>b{color:#B99AFF}
+
+
+/* ELITEAXIS GLOBAL — premium architectural methodology section */
+.architecture-method{
+ background:radial-gradient(ellipse at 8% 12%,#12283B 0%,#0B0D16 48%,#171328 100%);
+ border-top:1px solid #26374C;border-bottom:1px solid #26374C;color:#E5E7EB;
+}
+.architecture-method:before{
+ opacity:.24;background-image:linear-gradient(#34465A 1px,transparent 1px),linear-gradient(90deg,#34465A 1px,transparent 1px);
+ background-size:36px 36px;mask-image:linear-gradient(90deg,#000,transparent 95%);
+}
+.method-heading h2{color:#F3F6FC;text-shadow:0 2px 22px #00D9FF12}
+.method-heading h2 em{background:linear-gradient(100deg,#00D9FF 0%,#8B5CF6 70%,#C4B5FD 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.method-heading>p{color:#B1BED0}
+.method-flow{background:linear-gradient(145deg,#172235E8,#111824E8);border:1px solid #34445A;border-radius:8px;box-shadow:0 22px 55px #03060B66,inset 0 1px #FFFFFF08;overflow:hidden}
+.method-step{background:linear-gradient(160deg,#19283B88,#10172288);border-right-color:#2C3A4E}
+.method-step:nth-child(n+4){border-top-color:#2C3A4E}
+.method-step>span{color:#79E9F7}
+.method-step h3{color:#F2F6FC}
+.method-step p{color:#AAB8CC}
+.method-step:after{height:3px;background:linear-gradient(90deg,#00D9FF,#8B5CF6,#C4B5FD);box-shadow:0 0 14px #00D9FF35}
+.method-step:hover{background:linear-gradient(155deg,#1C3047,#171A2B)}
+.method-foot{color:#9EACC0}
+.method-foot b{color:#B9C7D9}
+@media(max-width:1000px){.method-step:nth-child(n+4){border-top-color:#2C3A4E}}
+@media(max-width:800px){.method-step:nth-child(n+3){border-top-color:#2C3A4E}}
+@media(max-width:480px){.method-step,.method-step:nth-child(3){border-top-color:#2C3A4E}.method-step:first-child{border-top:0}}
