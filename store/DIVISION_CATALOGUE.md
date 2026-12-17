@@ -54,7 +54,17 @@
 9. Mockups, travel and seasonal collections, only with clear asset/font rights.
 
 ### Current SKU allocation
-- EA-CRE-001 — Business Branding & Social Media Kit (active build v0.1.0; cross-editor and platform QA pending).\n- EA-CRE-002 — Premium Brand Identity Presentation Kit (active build v0.1.0; 12-slide PowerPoint deck generated and CI verified; visual/editorial and font/IP review pending).
+- EA-CRE-001 — Business Branding & Social Media Kit (active build v0.1.0; five package validation tests passed; cross-editor, safe-area and licence QA pending).
+- EA-CRE-002 — Premium Brand Identity Presentation Kit (private PR #17; dedicated product CI and repository Starter CI passed; 12-slide PPTX package; visual, font/IP and licence QA pending).
+- EA-CRE-003 — Social Media Content Calendar & Post Templates (private PR #18; dedicated product CI and repository Starter CI passed; 30-day calendar, six SVG layouts and CSV templates; visual/editorial/licence QA pending).
+- EA-CRE-004 — Architecture Portfolio & Project Sheet Pack (private PR #19; dedicated product CI and repository Starter CI passed; four SVG boards and project templates; visual, confidentiality and licence QA pending).
+- EA-CRE-005 — Interior Moodboard & Material Palette Kit (private PR #20; dedicated product CI and repository Starter CI passed; four SVG boards and material/source templates; sourcing, visual and licence QA pending).
+- EA-CRE-006 — Business Proposal & Pitch Deck Templates (private PR #21; dedicated product CI and repository Starter CI passed; 10-slide PPTX and commercial/scope templates; legal/editorial/licence QA pending).
+- EA-CRE-007 — Resume, CV & Professional Portfolio Design Pack (private PR #22; dedicated product CI and repository Starter CI passed; three DOCX templates and CSV trackers; Word/LibreOffice, privacy and editorial QA pending).
+- EA-CRE-008 — Printable Planner & Productivity Journal (private PR #23; dedicated product CI and repository Starter CI passed; four-page PDF, SVG sources and trackers; print/visual/licence QA pending).
+- EA-CRE-009 — Original SVG Icon & Infographic Collection (private PR #24; dedicated product CI and repository Starter CI passed; 25 icons, sprite and four infographic boards; accessibility/visual/licence QA pending).
+- EA-CRE-010 — Event Invitation & Celebration Stationery Pack (private PR #25; dedicated product CI and repository Starter CI passed; four SVG layouts and event templates; print, privacy and rights QA pending).
+All ten are draft builds only; none is approved for sale.
 
 ## 03 — EA AI STUDIO
 
@@ -68,7 +78,17 @@
 7. Model setup guides, capability notes, evaluation rubrics and reproducibility checklists.
 
 ### Current SKU allocation
-- EA-AI-001 — AI Prompt & Workflow Toolkit (active build v0.1.0; editorial and sample-run review pending).
+- EA-AI-001 — AI Prompt & Workflow Toolkit (active build v0.1.0; five package validation tests passed; editorial and multi-provider sample-run review pending).
+- EA-AI-002 — AI Business Operations Agent Pack (private PR #28; dedicated product CI and repository Starter CI passed; 10 bounded role cards and workflow templates; scenario/editorial/licence QA pending).
+- EA-AI-003 — AI Python Developer & Code Review Workflow Pack (private PR #31; dedicated product CI and repository Starter CI passed; 15 workflows and review templates; editorial/sample-run QA pending).
+- EA-AI-004 — AI Research & Fact-Checking Toolkit (private PR #32; dedicated product CI and repository Starter CI passed; evidence matrix and source-log templates; editorial/sample-run QA pending).
+- EA-AI-005 — AI Image Art-Direction & Prompt Studio (private PR #33; dedicated product CI and repository Starter CI passed; visual brief and iteration templates; provider/model rights review pending).
+- EA-AI-006 — AI Video Storyboard & Shot Planning Kit (private PR #34; dedicated product CI and repository Starter CI passed; shot-list and continuity templates; rights/sample-run QA pending).
+- EA-AI-007 — AI Short-Film Preproduction Pack (private PR #35; repository Starter CI passed; originality, editorial and rights QA pending).
+- EA-AI-008 — AI Marketing & Content Repurposing System (private PR #36; repository Starter CI passed; editorial, factuality and rights QA pending).
+- EA-AI-009 — AI Customer Support Knowledge Workflow (private PR #37; repository Starter CI passed; policy-boundary and sample-case QA pending).
+- EA-AI-010 — AI Model Evaluation & Prompt Testing Lab (canonical private PR #27; dedicated product CI and repository Starter CI passed; editorial/sample-run, licence and buyer-delivery QA pending).
+EA-AI-011 Prompt Security & Red-Team Toolkit (private PR #30) is a separate additional candidate, outside the initial ten slots. PR #38 AI Business Proposal & Document Kit is unassigned (SKU TBD). All remain not for sale.
 
 ## 04 — EA GAMES & INTERACTIVE
 
@@ -82,7 +102,17 @@
 7. Sound, music and media asset packs only when commercial rights are documented.
 
 ### Current SKU allocation
-- EA-GAME-001 — Neon Memory Grid browser game prototype (active prototype v0.1.0; browser/device and accessibility QA pending).\n- EA-GAME-002 — Cyber Maze Runner browser game (active prototype v0.1.0 draft; dedicated CI passed, browser/device/accessibility QA pending).\n- EA-GAME-003 — Logic Circuit Puzzle browser prototype (active draft v0.1.0; private PR #40; solvable route topology implemented, CI running; gameplay QA pending).\n- EA-GAME-004 — Interactive Story: The Last Signal (active draft v0.1.0; private PR #41; dedicated story validation CI passed; browser/accessibility QA pending).\n- EA-GAME-005 — Skyline Sprint 2D Platformer Starter (active draft v0.1.0; private PR #42; dedicated and repository-wide CI passed; browser/device QA pending).\n- EA-GAME-006 — Game UI & HUD Component Pack (active draft v0.1.0; private PR #43; dedicated and repository-wide CI passed; browser/accessibility QA pending).\n- EA-GAME-007 — Indie Game Level Design Workbook (active draft v0.1.0; private PR #44; dedicated CSV/workbook validation CI passed; full CI/editor QA pending).\n- EA-GAME-008 — Quiz & Learning Game Builder (active draft v0.1.0; private PR #45; dedicated quiz validation and repository Starter CI passed; manual keyboard/screen-reader and browser QA pending).\n\n**SKU integrity note:** Private PR #46 (Game Jam Toolkit) and PR #47 (Dialogue & Story Builder) are unassigned candidate builds, not EA-GAME-009 or EA-GAME-010. The canonical lineup remains EA-GAME-009 Interactive Product Demo & Presentation Kit and EA-GAME-010 Game QA & Playtest Toolkit. Do not merge or publish the candidate builds under those canonical SKUs without a reviewed catalogue change.
+- EA-GAME-001 — Neon Memory Grid browser game prototype (active prototype v0.1.0; six game-engine tests and source checks passed; manual browser/device/accessibility QA pending).
+- EA-GAME-002 — Cyber Maze Runner browser game (private PR #39; dedicated prototype validation and repository Starter CI passed; browser/device/gameplay QA pending).
+- EA-GAME-003 — Logic Circuit Puzzle browser prototype (private PR #40; dedicated prototype validation and repository Starter CI passed; manual solvability/gameplay QA pending).
+- EA-GAME-004 — Interactive Story: The Last Signal (private PR #41; dedicated story validation and repository Starter CI passed; browser/accessibility/content QA pending).
+- EA-GAME-005 — Skyline Sprint 2D Platformer Starter (private PR #42; dedicated validation and repository Starter CI passed; manual desktop/mobile gameplay QA pending).
+- EA-GAME-006 — Game UI & HUD Component Pack (private PR #43; dedicated validation and repository Starter CI passed; browser/accessibility QA pending).
+- EA-GAME-007 — Indie Game Level Design Workbook (private PR #44; dedicated workbook validation and repository Starter CI passed; spreadsheet/editorial QA pending).
+- EA-GAME-008 — Quiz & Learning Game Builder (private PR #45; dedicated validation and repository Starter CI passed; keyboard/screen-reader/browser QA pending).
+- EA-GAME-009 — Interactive Product Demo & Presentation Kit (canonical planned SKU; not yet built).
+- EA-GAME-010 — Game QA & Playtest Toolkit (canonical planned SKU; not yet built).
+**SKU integrity:** Private PR #46 Game Jam Toolkit and PR #47 Dialogue & Story Builder are unassigned candidates, not EA-GAME-009/010. Do not merge or publish under canonical SKUs without a reviewed catalogue change.
 
 ## 05 — EA NFT & DIGITAL COLLECTIBLES
 
