@@ -12,7 +12,7 @@
 |---|---|---|---|
 | EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001, EA-WEB-002 and EA-BIZ-001 active builds; three legacy listings paused |
 | EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 through EA-CRE-010 active builds |
-| EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001–010 have active draft builds/candidates with different QA stages; EA-AI-011 is a separate draft candidate. None is approved for sale. |
+| EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001–010 have active draft builds/candidates with different QA stages; canonical EA-AI-010 build is in private PR #27 with dedicated and Starter CI passed. EA-AI-011 is a separate draft candidate. None is approved for sale. |
 | EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001 through EA-GAME-008 active prototypes |
 | EA NFT & DIGITAL COLLECTIBLES | [Open division page](divisions/ea-nft-digital-collectibles.html) | Original art, limited-edition digital collectibles, metadata and real utility-linked concepts | Compliance-gated; no release build or sales |
 
