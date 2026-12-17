@@ -270,3 +270,9 @@ section[id]{scroll-margin-top:104px}
 @media(max-width:800px){.method-heading{grid-template-columns:1fr;gap:18px}.method-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.method-step:nth-child(3){border-right:1px solid #E1E6ED}.method-step:nth-child(2n){border-right:0}.method-step:nth-child(n+3){border-top:1px solid #E1E6ED}.method-step:last-child{grid-column:1/-1}.method-foot{align-items:flex-start;flex-direction:column;gap:7px}}
 @media(max-width:480px){.collection-grid{grid-template-columns:1fr}.method-flow{grid-template-columns:1fr}.method-step,.method-step:nth-child(3){min-height:135px;border-right:0;border-top:1px solid #E1E6ED}.method-step:first-child{border-top:0}.method-step:last-child{grid-column:auto}.method-step h3{margin:14px 0 7px}.method-heading h2{font-size:36px}}
 @media(prefers-reduced-motion:reduce){.method-step:after{transition:none}}
+
+
+/* Four-division hero architecture labels */
+.chip-three{top:38px;right:16px}
+.chip-four{bottom:28px;left:12px}
+@media(max-width:800px){.chip-three{top:0;right:8%}.chip-four{bottom:0;left:8%}.hero-art .art-chip{font-size:7px;padding:8px 9px}}
