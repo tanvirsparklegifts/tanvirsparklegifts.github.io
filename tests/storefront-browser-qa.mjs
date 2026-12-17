@@ -84,7 +84,7 @@ try {
 
   fs.writeFileSync("test-results/qa-summary.json", JSON.stringify({
     base, desktop, mobile,
-    axe: { violations: axeDesktop.violations.map(v => ({ id: v.id, impact: v.impact, help: v.help, nodes: v.nodes.length })) },
+    axe: { violations: axeDesktop.violations.map(v => ({ id: v.id, impact: v.impact, help: v.help, nodes: v.nodes.map(n => ({ target: n.target, html: n.html, failureSummary: n.failureSummary })) })) },
     consoleErrors, pageErrors, results, failures
   }, null, 2));
 
