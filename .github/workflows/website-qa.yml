@@ -10,6 +10,7 @@ on:
       - "store/**"
       - "tools.html"
       - "scripts/website_qa.py"
+      - "tests/**"
       - ".github/workflows/website-qa.yml"
   pull_request:
     paths:
@@ -20,6 +21,7 @@ on:
       - "store/**"
       - "tools.html"
       - "scripts/website_qa.py"
+      - "tests/**"
       - ".github/workflows/website-qa.yml"
 
 jobs:
@@ -34,3 +36,36 @@ jobs:
         run: python scripts/website_qa.py
       - name: Check JavaScript syntax
         run: find . -path './.git' -prune -o -name '*.js' -type f -print0 | xargs -0 -r -n1 node --check
+
+  browser-site-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install browser QA dependencies
+        run: npm install --no-save --package-lock=false playwright @axe-core/playwright
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Start local static website server
+        run: |
+          python -m http.server 8000 --bind 127.0.0.1 >/tmp/eliteaxis-store-http.log 2>&1 &
+          for attempt in {1..20}; do
+            if curl --fail --silent http://127.0.0.1:8000/store/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/eliteaxis-store-http.log
+          exit 1
+      - name: Run desktop, mobile and WCAG browser checks
+        run: node tests/storefront-browser-qa.mjs
+      - name: Upload browser screenshots and QA report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: storefront-browser-qa
+          path: test-results/
+          if-no-files-found: warn
