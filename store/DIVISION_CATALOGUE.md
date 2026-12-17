@@ -13,7 +13,7 @@
 | EA DIGITAL | [Open division page](divisions/ea-digital.html) | Software, developer tools, business, finance, education, productivity, cybersecurity and Web3 | EA-API-001, EA-API-002, EA-WEB-001, EA-TRD-002, EA-AUTO-001, EA-WEB-002 and EA-BIZ-001 active builds; three legacy listings paused |
 | EA CREATIVE | [Open division page](divisions/ea-creative.html) | Branding, templates, printables, graphics, illustration, digital art and architecture/3D resources | EA-CRE-001 through EA-CRE-010 active builds |
 | EA AI STUDIO | [Open division page](divisions/ea-ai-studio.html) | Prompt systems, agents, automation workflows, AI image/video/film production resources | EA-AI-001, EA-AI-002, EA-AI-007, EA-AI-008, EA-AI-009 and EA-AI-010 active build candidates; EA-AI-003–006 and EA-AI-011 drafts/QA underway |
-| EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001, EA-GAME-002 and EA-GAME-003 active prototypes |
+| EA GAMES & INTERACTIVE | [Open division page](divisions/ea-games-interactive.html) | Original games, interactive apps, game UI/assets, storytelling and development starters | EA-GAME-001 through EA-GAME-004 active prototypes |
 | EA NFT & DIGITAL COLLECTIBLES | [Open division page](divisions/ea-nft-digital-collectibles.html) | Original art, limited-edition digital collectibles, metadata and real utility-linked concepts | Compliance-gated; no release build or sales |
 
 ## 01 — EA DIGITAL
@@ -82,7 +82,7 @@
 7. Sound, music and media asset packs only when commercial rights are documented.
 
 ### Current SKU allocation
-- EA-GAME-001 — Neon Memory Grid browser game prototype (active prototype v0.1.0; browser/device and accessibility QA pending).\n- EA-GAME-002 — Cyber Maze Runner browser game (active prototype v0.1.0 draft; dedicated CI passed, browser/device/accessibility QA pending).\n- EA-GAME-003 — Logic Circuit Puzzle browser prototype (active draft v0.1.0; private PR #40; solvable route topology implemented, CI running; gameplay QA pending).
+- EA-GAME-001 — Neon Memory Grid browser game prototype (active prototype v0.1.0; browser/device and accessibility QA pending).\n- EA-GAME-002 — Cyber Maze Runner browser game (active prototype v0.1.0 draft; dedicated CI passed, browser/device/accessibility QA pending).\n- EA-GAME-003 — Logic Circuit Puzzle browser prototype (active draft v0.1.0; private PR #40; solvable route topology implemented, CI running; gameplay QA pending).\n- EA-GAME-004 — Interactive Story: The Last Signal (active draft v0.1.0; private PR #41; dedicated story validation CI passed; browser/accessibility QA pending).
 
 ## 05 — EA NFT & DIGITAL COLLECTIBLES
 
@@ -168,7 +168,7 @@ A separate compliance-gated collection, not a division. Only verified authorised
 | EA-GAME-001 | Neon Memory Grid | Original playable browser memory game with 4×4 board, timer, move counter and keyboard-operable cards. | ACTIVE PROTOTYPE — BROWSER QA PENDING |
 | EA-GAME-002 | Cyber Maze Runner | Original browser maze game with procedural grid, key/exit objective, keyboard and touch controls. | ACTIVE PROTOTYPE — PRIVATE PR #39; CI PASSED |
 | EA-GAME-003 | Logic Circuit Puzzle | Interactive logic-puzzle prototype with route topology designed to guarantee a solution under tile rotation. | ACTIVE PROTOTYPE — PRIVATE PR #40; CI RUNNING; GAMEPLAY QA PENDING |
-| EA-GAME-004 | Interactive Story: The Last Signal | Branching narrative demo with choice tracking, multiple endings and accessible text presentation. | PLANNED — STORY/BUILD REQUIRED |
+| EA-GAME-004 | Interactive Story: The Last Signal | Original branching story browser demo with 17 scenes and four reachable endings; semantic choice buttons and live scene announcement. | ACTIVE PROTOTYPE — PRIVATE PR #41; DEDICATED CI PASSED; FULL CI / BROWSER QA PENDING |
 | EA-GAME-005 | 2D Platformer Starter Project | Reusable original platformer foundation with movement, collision, checkpoints and level configuration. | PLANNED — GAME BUILD REQUIRED |
 | EA-GAME-006 | Game UI & HUD Component Pack | Original menus, settings panels, HUD widgets, inventory and responsive interface components. | PLANNED — ORIGINAL-ASSET BUILD REQUIRED |
 | EA-GAME-007 | Indie Game Level Design Workbook | Level flow maps, difficulty curves, encounter planning and playtest feedback templates. | PLANNED — SPECIFICATION ONLY |
