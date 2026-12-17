@@ -325,3 +325,7 @@ body{background:#0B0D16;color:#E5E7EB}
 .services{background:linear-gradient(135deg,#111827,#171328)}
 .about,.support,.legal,.all-products-section .catalogue-title{color:#E5E7EB}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* WCAG contrast refinements for the dark storefront */
+.intro .eyebrow.dark{color:#00D9FF}
+.trust-grid div>b{color:#B99AFF}
