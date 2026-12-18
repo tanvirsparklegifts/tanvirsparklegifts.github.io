@@ -1,6 +1,6 @@
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.nav-links');if(toggle&&nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));}
 
-/* Search and availability filters for the master product catalogue. */
+/* Search and per-SKU availability filters for the canonical master catalogue. */
 (() => {
   const root = document.getElementById("all-products");
   if (!root) return;
@@ -16,10 +16,11 @@ const toggle=document.querySelector('.menu-toggle');const nav=document.querySele
     let visibleCount = 0;
 
     groups.forEach((group) => {
-      const statusMatches = selected === "all" || group.dataset.availability === selected;
       let groupCount = 0;
       group.querySelectorAll("li").forEach((item) => {
         const text = item.textContent.toLocaleLowerCase();
+        const itemStatus = item.dataset.availability || group.dataset.availability || "planned";
+        const statusMatches = selected === "all" || itemStatus === selected;
         const matches = statusMatches && (!query || text.includes(query));
         item.hidden = !matches;
         if (matches) groupCount += 1;
@@ -28,9 +29,9 @@ const toggle=document.querySelector('.menu-toggle');const nav=document.querySele
       visibleCount += groupCount;
     });
 
-    const statusLabel = selected === "all" ? "all statuses" : selected.replace("-", " ");
+    const statusLabels = {all: "all statuses", available: "available now", development: "in development", planned: "planned"};
     output.textContent = visibleCount
-      ? `Showing ${visibleCount} catalogue entries · ${statusLabel}.`
+      ? `Showing ${visibleCount} unique SKU entries · ${statusLabels[selected] || selected}.`
       : "No matching products. Try another search or availability filter.";
   };
 
