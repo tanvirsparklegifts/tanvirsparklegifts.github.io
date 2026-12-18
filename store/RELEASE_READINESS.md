@@ -8,6 +8,8 @@ Store: https://tanvirsparklegifts.github.io/store/
 - Four division landing pages are present: EA DIGITAL, EA CREATIVE, EA AI STUDIO, and EA GAMES & INTERACTIVE.
 - Each division page enumerates 10 canonical SKU concepts (40 total).
 - Homepage master catalogue has been reconciled to 40 unique SKU entries, grouped by division, with eight individual SKU rows marked in development and 32 planned. No product is shown as currently purchasable.
+- Fresh repository-content validation confirmed 40 catalogue rows, 40 unique SKU IDs, no duplicate IDs, no missing/extra SKU versus four division lineups, and zero availability-now entries.
+- Static internal-link and fragment validation across all 16 repository HTML pages checked 237 href/src references and found zero missing local files or fragment targets. This is a static check, not a live browser rendering check.
 - Catalogue search and availability filtering now evaluates status per SKU, rather than using group-level availability. Search result text reports unique SKU count.
 - Homepage, four division pages, about/support/policy pages and the FastAPI product brief now use updated cache-busting CSS/JS query strings `v=20261218-2` after the catalogue update. Homepage build version is `2026.12.18.2`. This is a cache mitigation attempt; it does not establish the Samsung Internet stale-HTML issue as fixed.
 - Sales remain paused. Do not enable checkout, publish products, or create live purchase links without explicit owner sales approval.
@@ -19,7 +21,7 @@ Store: https://tanvirsparklegifts.github.io/store/
 ## Remaining release-readiness work
 1. Wait for and verify current GitHub Actions Website QA and Pages deployment status against latest commit.
 2. Review mobile readability, card spacing, navigation, and division-page consistency at small viewports.
-3. Validate internal links and catalogue filter/search behavior against 40 SKUs, plus accessibility and JS console checks after this update.
+3. Run the automated Website QA workflow and validate catalogue filter/search interaction, accessibility and JS console behavior after this update. Static SKU and internal-link checks have passed.
 4. Review support-agent behavior and support page contact pathways; do not imply unattended support or order automation unless verified.
 5. Review each product package, preview, licence/rights, pricing, delivery instructions, and support boundaries. Mark gaps explicitly; keep sales paused.
 6. Re-test cache/version handling specifically in Samsung Internet with owner-provided device confirmation. A successful workflow or Chromium test is not proof of Samsung verification.
