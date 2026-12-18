@@ -471,3 +471,33 @@ footer,.site-footer{background:#070A12;color:#C2CDDC}
  html{scroll-behavior:auto}
  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Premium dark catalogue skin — high-contrast cyan/violet on midnight surfaces. */
+.all-products-section{background:radial-gradient(ellipse at 8% 0%,#172b43 0%,transparent 42%),linear-gradient(145deg,#0b0d16,#101827 68%,#0b0d16);border:1px solid #2b3b52;color:#e5e7eb;box-shadow:0 18px 48px #0003}
+.all-products-section .eyebrow.dark{color:#00d9ff}
+.catalogue-count{color:#a9b8cb}
+.catalogue-title h3{color:#eef4fb}
+.catalogue-title h3 em{color:#b49aff}
+.catalogue-title p{color:#b4c1d3}
+.catalogue-store-link{background:linear-gradient(110deg,#102d3b,#211934);color:#65eaff;border:1px solid #2b5268}
+.catalogue-status-legend .legend-live{background:#17352d;color:#8ce7b8;border:1px solid #285944}
+.catalogue-status-legend .legend-build{background:#12313d;color:#66eaff;border:1px solid #24566a}
+.catalogue-status-legend .legend-plan{background:#251d3b;color:#c5adff;border:1px solid #4a3970}
+.catalogue-controls{background:linear-gradient(135deg,#121d2c,#151629);border:1px solid #30435c}
+.catalogue-controls label{color:#b7c6d9}
+.catalogue-controls input,.catalogue-controls select{background:#080e18;border:1px solid #354a63;color:#edf5ff}
+.catalogue-controls input::placeholder{color:#788ba4}
+.catalogue-results{color:#a8bad0}
+.catalogue-group{background:linear-gradient(150deg,#172235 0%,#111827 58%,#0d1420 100%);border:1px solid #34465f;border-top-width:3px;border-radius:8px;box-shadow:0 8px 24px #0002}
+.catalogue-group-head{color:#62e7ff}
+.catalogue-group-head b{color:#b7c6d9}
+.catalogue-group h4{color:#f0f5fc}
+.catalogue-group li{border-top:1px solid #2a3a50}
+.catalogue-group li>span{color:#e7f0fb}
+.catalogue-group li small{color:#9fb5ce}
+.catalogue-group li em{color:#c1a7ff}
+.catalogue-group li:hover{background:#00d9ff08}
+.catalogue-foot{color:#9eafc4}
+.catalogue-disclaimer{color:#a5b5c9}
+@media(max-width:440px){.catalogue-group{padding:15px}.catalogue-group li{grid-template-columns:minmax(0,1fr)}.catalogue-group li em{grid-column:1;grid-row:auto;text-align:left}}
