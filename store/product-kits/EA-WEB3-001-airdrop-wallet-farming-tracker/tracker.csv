@@ -1,0 +1,2 @@
+project,chain,wallet_alias,task,eligibility_status,task_status,first_seen_utc,deadline_utc,tx_reference_public,estimated_cost_usd,claim_status,notes
+Example project,Example chain,Wallet A,Read official docs,Unverified,Not started,,,,0,Not eligible yet,Replace example
