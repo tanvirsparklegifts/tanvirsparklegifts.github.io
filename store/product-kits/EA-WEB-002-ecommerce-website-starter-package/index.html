@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="EA-WEB-002 responsive e-commerce starter prototype with catalog, cart mock, and checkout placeholder.">
+<title>EA DIGITAL — Commerce Starter</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0d16;--panel:#131827;--line:#283247;--text:#e5e7eb;--muted:#9ca9bd;--cyan:#00d9ff;--violet:#8a2be2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0,#17243b 0,transparent 45%),var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:1100px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.12em}.brand span{color:var(--cyan)}button{cursor:pointer;border:1px solid var(--cyan);background:linear-gradient(120deg,#0b3543,#25153e);color:white;border-radius:12px;padding:10px 14px;font-weight:700}button:focus-visible{outline:3px solid white;outline-offset:2px}.hero{padding:40px 0}.hero h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;margin:0 0 14px}.hero p,.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{border:1px solid var(--line);background:linear-gradient(145deg,#151c2c,#101420);border-radius:18px;padding:20px}.card h2{font-size:1.15rem}.price{color:var(--cyan);font-size:1.35rem;font-weight:800}.cart{margin-top:28px;border:1px solid var(--violet);border-radius:18px;padding:20px;background:#151123}.notice{border-left:3px solid var(--cyan);padding:10px 14px;background:#10202a;color:#c9f6ff}footer{max-width:1100px;margin:auto;padding:24px;color:var(--muted);border-top:1px solid var(--line)}@media(max-width:600px){header,main{padding:16px}header{align-items:flex-start}.hero{padding:28px 0}}
+</style>
+</head>
+<body>
+<header><div class="brand">EA <span>DIGITAL</span></div><button id="cartToggle" aria-controls="cart" aria-expanded="true">Cart (<span id="cartCount">0</span>)</button></header>
+<main>
+<section class="hero"><p class="muted">COMMERCE STARTER · PROTOTYPE</p><h1>Build a storefront.<br><span style="color:var(--cyan)">Keep it clear.</span></h1><p>A responsive catalog and local cart mock for developer demonstrations. No live checkout or payment collection is connected.</p></section>
+<section aria-label="Product catalog" class="grid" id="catalog"></section>
+<section class="cart" id="cart"><h2>Your demo cart</h2><div id="cartItems" aria-live="polite">Cart is empty.</div><p class="price" id="total">$0.00</p><button id="checkout">Checkout preview</button><p class="notice" id="message" role="status">Demo only. This cart is stored in page memory and does not create orders.</p></section>
+</main>
+<footer>EA DIGITAL · Starter source · Replace demo products and add a vetted payment provider before production.</footer>
+<script>
+"use strict";
+const products=[{id:"starter",name:"Website Starter Template",price:19.00,description:"Responsive catalog and storefront foundation."},{id:"workflow",name:"Business Workflow Pack",price:9.00,description:"Editable operations templates for small teams."},{id:"creative",name:"Brand Presentation Kit",price:14.00,description:"A starter deck for identity presentation."}];
+const cart=new Map();const catalog=document.querySelector("#catalog");
+const money=n=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"}).format(n);
+products.forEach(p=>{const article=document.createElement("article");article.className="card";const h=document.createElement("h2");h.textContent=p.name;const d=document.createElement("p");d.className="muted";d.textContent=p.description;const price=document.createElement("p");price.className="price";price.textContent=money(p.price);const btn=document.createElement("button");btn.textContent="Add to demo cart";btn.addEventListener("click",()=>{cart.set(p.id,(cart.get(p.id)||0)+1);renderCart()});article.append(h,d,price,btn);catalog.append(article)});
+function renderCart(){const box=document.querySelector("#cartItems");box.replaceChildren();let total=0,count=0;if(!cart.size){box.textContent="Cart is empty."}else{cart.forEach((qty,id)=>{const p=products.find(x=>x.id===id);total+=p.price*qty;count+=qty;const row=document.createElement("p");row.textContent=p.name+" × "+qty+" — "+money(p.price*qty);box.append(row)})}document.querySelector("#total").textContent=money(total);document.querySelector("#cartCount").textContent=count}
+document.querySelector("#checkout").addEventListener("click",()=>{document.querySelector("#message").textContent="Checkout is a placeholder. No payment, order, or personal data is submitted."});
+document.querySelector("#cartToggle").addEventListener("click",e=>{const el=document.querySelector("#cart");el.hidden=!el.hidden;e.currentTarget.setAttribute("aria-expanded",String(!el.hidden))});
+renderCart();
+</script>
+</body>
+</html>
