@@ -1,0 +1,4 @@
+asset,symbol,network,wallet_alias,quantity,average_entry_usd,current_price_usd,fees_usd,notes
+Bitcoin,BTC,Bitcoin,Main wallet,0,0,0,0,
+Ethereum,ETH,Ethereum,Main wallet,0,0,0,0,
+Stablecoin,USDT,TRON,Trading wallet,0,0,1.0,
