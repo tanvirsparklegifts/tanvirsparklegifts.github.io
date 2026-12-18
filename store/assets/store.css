@@ -501,3 +501,9 @@ footer,.site-footer{background:#070A12;color:#C2CDDC}
 .catalogue-foot{color:#9eafc4}
 .catalogue-disclaimer{color:#a5b5c9}
 @media(max-width:440px){.catalogue-group{padding:15px}.catalogue-group li{grid-template-columns:minmax(0,1fr)}.catalogue-group li em{grid-column:1;grid-row:auto;text-align:left}}
+
+/* Category artwork thumbnails — the four division sections use matching bespoke media */
+.division-top{gap:12px}
+.division-media-thumb{width:76px;height:54px;object-fit:cover;border:1px solid #00D9FF35;border-radius:6px;opacity:.94;flex:0 0 auto;box-shadow:0 5px 18px #0004}
+.creative .division-media-thumb{border-color:#B48AFF55}
+@media(max-width:480px){.division-media-thumb{width:62px;height:46px}}
