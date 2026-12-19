@@ -1,0 +1,3 @@
+shot_id,scene,time_in,time_out,duration_seconds,action,shot_size,angle,camera_movement,lighting,palette,audio,transition,continuity_anchor,status
+SH-001,SC-001,00:00,00:05,5,Establish location,Wide,Eye level,Slow push,Soft dawn,Cool blue,Ambient,Hard cut,Location/weather,Planned
+SH-002,SC-001,00:05,00:09,4,Introduce subject,Medium,Three-quarter,Static,Soft key,Neutral,Dialogue,Match cut,Wardrobe/prop,Planned
