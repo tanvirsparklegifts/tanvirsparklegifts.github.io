@@ -1,0 +1,11 @@
+process_id,process_name,division,owner,trigger,frequency,priority,status,sop_path,last_reviewed
+OPS-001,Customer request intake,Operations,[CUSTOMIZE],New request received,Daily,High,Documented,SOP-001,[YYYY-MM-DD]
+OPS-002,Digital product quality review,Product,[CUSTOMIZE],Before product release,Per release,High,Documented,SOP-002,[YYYY-MM-DD]
+OPS-003,Order fulfillment tracking,Sales,[CUSTOMIZE],Paid order received,Per order,High,Documented,SOP-003,[YYYY-MM-DD]
+OPS-004,Customer support escalation,Support,[CUSTOMIZE],Issue exceeds first-line scope,As needed,Medium,Documented,SOP-004,[YYYY-MM-DD]
+OPS-005,Monthly business review,Management,[CUSTOMIZE],Month end,Monthly,Medium,Documented,SOP-005,[YYYY-MM-DD]
+OPS-006,Access and permission review,Security,[CUSTOMIZE],Staff/tool access change,Monthly,High,Documented,SOP-006,[YYYY-MM-DD]
+OPS-007,Backup verification,IT,[CUSTOMIZE],Scheduled backup completed,Weekly,High,Documented,SOP-007,[YYYY-MM-DD]
+OPS-008,Product listing update,Marketing,[CUSTOMIZE],Catalog/product changes,Per change,Medium,Documented,SOP-008,[YYYY-MM-DD]
+OPS-009,Incident and defect handling,Operations,[CUSTOMIZE],Incident/defect reported,As needed,High,Documented,SOP-009,[YYYY-MM-DD]
+OPS-010,Expense and record reconciliation,Finance,[CUSTOMIZE],Month end,Monthly,High,Documented,SOP-010,[YYYY-MM-DD]
