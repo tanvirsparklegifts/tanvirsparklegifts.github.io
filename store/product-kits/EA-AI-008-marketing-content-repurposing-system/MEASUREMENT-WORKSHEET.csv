@@ -1,0 +1,5 @@
+metric,definition,baseline,target,observed,period,source,interpretation,caveat
+Reach,Unique people exposed,,,,,,,Do not equate reach with conversion
+Engagement rate,Engagement divided by defined denominator,,,,,,,State denominator
+Click-through rate,Clicks divided by impressions or delivered,,,,,,,Use one consistent definition
+Conversion rate,Conversions divided by defined eligible population,,,,,,,Attribute only with suitable evidence
