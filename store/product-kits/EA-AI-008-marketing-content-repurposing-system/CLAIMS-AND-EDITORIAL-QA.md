@@ -1,0 +1,11 @@
+# Claims & Editorial QA
+- [ ] Each claim traces to supplied approved source material
+- [ ] Statistics include source, date, denominator and context
+- [ ] Testimonials and endorsements are genuine and permissioned
+- [ ] Prices, discounts and guarantees are current and approved
+- [ ] Comparative claims use equivalent criteria and evidence
+- [ ] Copyright, image, music and font rights checked
+- [ ] Disclosures are present where required
+- [ ] Captions, alt text and contrast reviewed
+- [ ] CTA is supplied and authorized
+- [ ] Named human approver and publication date recorded
