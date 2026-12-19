@@ -1,0 +1,13 @@
+template,field,description,validation
+Research Brief,question,One answerable research question,Single sentence
+Research Brief,scope,Included and excluded topics,Explicit boundaries
+Research Brief,date_range,Relevant time window,Start and end dates
+Claim Ledger,claim_id,Stable claim identifier,Unique ID
+Claim Ledger,claim_text,Atomic factual proposition,One claim per row
+Claim Ledger,verdict,Supported Partial Contradicted Unverified,Controlled value
+Claim Ledger,source_locator,Exact page section table or timestamp,Must resolve in source
+Source Register,source_id,Stable source identifier,Unique ID
+Source Register,publisher,Issuing organization,As displayed
+Source Register,published_date,Publication date,Do not confuse with event date
+Source Register,accessed_date,Date checked,ISO 8601
+Source Register,source_type,Primary secondary dataset interview,Controlled category
