@@ -1,0 +1,5 @@
+workstream,deliverable,description,quantity,unit,estimated_hours,rate,currency,one_time_cost,recurring_cost,third_party_cost,assumption,exclusion,acceptance_criteria,owner,due_date,status
+Discovery,Requirements brief,Confirmed needs and constraints,1,document,0,0,USD,0,0,0,Client provides stakeholder access,Travel excluded,Client approves written brief,Provider,[YYYY-MM-DD],Estimate
+Design,Concept direction,Initial concepts and review,1,package,0,0,USD,0,0,0,One review round,Additional rounds excluded,Written approval of selected concept,Provider,[YYYY-MM-DD],Estimate
+Implementation,Core delivery,Agreed build or service scope,1,project,0,0,USD,0,0,0,Dependencies available on time,Unlisted integrations excluded,Acceptance tests pass,Provider,[YYYY-MM-DD],Estimate
+Handover,Documentation and transfer,Source files and agreed documentation,1,package,0,0,USD,0,0,0,Client confirms recipient,Long-term support excluded,Files delivered and receipt confirmed,Provider,[YYYY-MM-DD],Estimate
