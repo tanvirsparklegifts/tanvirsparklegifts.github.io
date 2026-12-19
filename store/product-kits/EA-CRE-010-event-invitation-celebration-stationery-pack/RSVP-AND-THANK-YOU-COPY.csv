@@ -1,0 +1,13 @@
+template,section,editable_copy
+RSVP,Heading,Kindly Respond
+RSVP,Body,Please let us know whether you will be joining us.
+RSVP,Accept,Joyfully accepts
+RSVP,Decline,Regretfully declines
+RSVP,Guest count,Number attending: ______
+RSVP,Dietary,Food or accessibility notes: ______
+RSVP,Deadline,Please reply by [DATE]
+Thank You,Heading,Thank You
+Thank You,Body,Your presence made the occasion meaningful.
+Thank You,Signoff,With appreciation — [HOST NAME]
+Schedule,Heading,Order of Events
+Schedule,Item, [TIME] — [EVENT]
