@@ -35,7 +35,7 @@ The target is **release-ready storefront + 40 individually prepared customer pac
 
 - No payment processor live keys or live transactions during preparation.
 - Trading tools remain read-only unless a separately reviewed feature explicitly requires otherwise; no wallet/withdrawal/order execution.
-- NFT/collectible minting and gift-card resale remain gated by rights, platform eligibility, compliance and payout review.
+- NFT and gift-card products are **excluded from the current EliteAxis Global store scope** per the owner's latest direction. Do not include them in catalogue, product builds, previews, integration research or release work.
 - Do not fabricate legal, license, support, customer or test evidence.
 - No paid infrastructure is assumed; identify unavoidable costs before a step that would incur them.
 
