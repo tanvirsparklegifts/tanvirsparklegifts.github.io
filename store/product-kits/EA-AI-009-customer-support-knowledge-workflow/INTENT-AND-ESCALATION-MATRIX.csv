@@ -1,0 +1,8 @@
+intent,example,required_evidence,first_response,escalation_trigger,owner_role
+Product/how-to,How do I use feature X,Approved product guide,Answer with cited steps,Guide absent or conflicting,Product support
+Order/delivery,Where is my order,Verified order system result,Explain only supplied status,No verified status,Order operations
+Billing/payment,Why was I charged,Approved billing policy and transaction evidence,Clarify known facts,Dispute or mismatch,Finance support
+Account/access,I cannot sign in,Approved recovery instructions,Share safe recovery steps,Identity/security anomaly,Account security
+Refund/return,I want a refund,Published policy and case facts,Explain process not outcome,Exception or dispute,Human support lead
+Privacy/security,My data is exposed,Incident procedure,Do not request secrets,Any suspected incident,Security/privacy owner
+Complaint/urgent,Service failure,Verified case history,Acknowledge and gather minimum facts,High impact or safety issue,Support manager
