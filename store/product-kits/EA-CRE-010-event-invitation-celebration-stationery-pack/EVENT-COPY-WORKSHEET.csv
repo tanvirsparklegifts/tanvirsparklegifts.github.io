@@ -1,0 +1,15 @@
+field,required,example_or_instruction
+Event type,yes,Wedding / birthday / launch / graduation
+Event title,yes,Use the approved event name
+Host name(s),yes,Confirm spelling with host
+Guest of honour,optional,Confirm preferred display name
+Date,yes,Include weekday and full date
+Start time,yes,Include timezone for online events
+Venue,yes,Include complete venue name
+Address,yes,Verify spelling and map details
+Dress code,optional,State only if applicable
+RSVP method,yes,Use an approved contact route
+RSVP deadline,yes,Use a clear date
+Accessibility contact,optional,Provide a suitable contact method
+Dietary information,optional,State how guests can share needs
+Additional notes,optional,Keep concise and verified
