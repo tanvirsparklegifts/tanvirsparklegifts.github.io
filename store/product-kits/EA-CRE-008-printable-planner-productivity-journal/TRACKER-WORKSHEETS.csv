@@ -1,0 +1,19 @@
+worksheet,field,description,example_or_rule
+Annual Goals,Outcome,Observable result,Publish portfolio v1
+Annual Goals,Measure,How success is verified,3 case studies live
+Annual Goals,Target Date,Date to review,2027-06-30
+Quarterly Milestones,Milestone,Deliverable checkpoint,Complete first draft
+Monthly Goals,Priority 1,Most important monthly outcome,Finish client proposal
+Monthly Goals,Priority 2,Second monthly outcome,Update portfolio
+Monthly Goals,Priority 3,Third monthly outcome,Review expenses
+Habit Tracker,Habit,Define a measurable habit,Read 10 pages
+Habit Tracker,Completion Rule,Exact threshold,10 pages completed
+Habit Tracker,Tracking Value,Use 1 complete / 0 not complete / blank untracked,1
+Project Tracker,Next Action,Single physical next step,Email draft to reviewer
+Project Tracker,Owner,One accountable person,Project lead
+Project Tracker,Due Date,Realistic commitment date,2027-01-15
+Weekly Review,Keep,What should continue,Daily planning
+Weekly Review,Change,What should be adjusted,Shorter task list
+Weekly Review,Stop,What is no longer useful,Unneeded status meeting
+Monthly Reset,Focus,One theme for next month,Ship portfolio
+Monthly Reset,First Action,Action scheduled within first week,Prepare project outline
