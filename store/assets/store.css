@@ -533,3 +533,17 @@ footer,.site-footer{background:#070A12;color:#C2CDDC}
  .division-label{font-size:7px;letter-spacing:.035em}
  .division-media-thumb{width:48px;height:40px}
 }
+
+/* 2026-12-19 premium artwork framing: make division media previews more legible on phones. */
+.division-media-thumb{width:94px;height:68px;object-fit:contain;padding:3px;border-radius:10px;background:linear-gradient(145deg,#17283b,#101123);border:1px solid rgba(0,217,255,.38);box-shadow:0 7px 22px rgba(0,0,0,.38),0 0 18px rgba(0,217,255,.07);opacity:1}
+.creative .division-media-thumb,.games .division-media-thumb{border-color:rgba(197,163,255,.48);box-shadow:0 7px 22px rgba(0,0,0,.38),0 0 18px rgba(197,163,255,.07)}
+@media(max-width:600px){
+ .division-top{grid-template-columns:minmax(0,1fr) 30px 72px;gap:8px}
+ .division-media-thumb{width:72px;height:56px;padding:2px;border-radius:8px}
+ .division-label{font-size:8px;letter-spacing:.045em}
+}
+@media(max-width:360px){
+ .division-top{grid-template-columns:minmax(0,1fr) 28px 60px;gap:6px}
+ .division-media-thumb{width:60px;height:48px}
+ .division-label{font-size:7px;letter-spacing:.025em}
+}
