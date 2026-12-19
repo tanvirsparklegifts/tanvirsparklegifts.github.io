@@ -1,0 +1,16 @@
+asset_id,filename,type,size,purpose
+ICON-01,architecture-grid.svg,icon,128x128,Architecture motif
+ICON-02,data-flow.svg,icon,128x128,System flow
+ICON-03,security-shield.svg,icon,128x128,Security shield
+ICON-04,cloud-stack.svg,icon,128x128,Cloud server stack
+ICON-05,api-connection.svg,icon,128x128,API endpoints
+ICON-06,analytics-chart.svg,icon,128x128,Analytics chart
+ICON-07,workflow-nodes.svg,icon,128x128,Workflow branching
+ICON-08,database-core.svg,icon,128x128,Database illustration
+ICON-09,shield-lock.svg,icon,128x128,Security and access
+ICON-10,mobile-app.svg,icon,128x128,Mobile app
+ICON-11,team-network.svg,icon,128x128,Team network
+ICON-12,launch-rocket.svg,icon,128x128,Launch illustration
+INFO-01,infographic-process.svg,infographic,1200x360,Four-step process
+INFO-02,infographic-metrics.svg,infographic,1200x520,Three-metric layout
+INFO-03,infographic-comparison.svg,infographic,1200x620,Two-column comparison
