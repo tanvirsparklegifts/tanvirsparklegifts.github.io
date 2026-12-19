@@ -1,0 +1,3 @@
+scene_id,int_ext,location,time_of_day,script_pages,cast,props,wardrobe,vfx_or_ai,permissions_needed,continuity_risk,owner,status
+SC-001,EXT,Old station,DAWN,1,Lead,Travel bag,Coat,Atmosphere plate,Location permission,Weather continuity,Producer,Open
+SC-002,INT,Control room,NIGHT,2,Lead;Operator,Console;radio,Uniform,Screen graphics,Logo clearance,Console layout,Art department,Open
