@@ -1,0 +1,12 @@
+# Short-Film Production Readiness Gate
+- [ ] Screenplay version locked and owner-approved
+- [ ] Scene breakdown matches locked script
+- [ ] Cast availability and releases documented
+- [ ] Location permission and access conditions confirmed
+- [ ] Props, wardrobe and safety needs reviewed
+- [ ] Music, fonts, stock, AI outputs and references rights documented
+- [ ] Budget, schedule and contingency assumptions approved
+- [ ] Data/privacy and sensitive portrayal reviewed
+- [ ] Accessibility plan includes captions and readable graphics
+- [ ] Backup, storage and versioning plan exists
+- [ ] Producer/director approval recorded before production
