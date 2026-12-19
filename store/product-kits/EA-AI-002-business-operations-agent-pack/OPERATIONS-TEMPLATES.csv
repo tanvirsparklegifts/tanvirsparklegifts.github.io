@@ -1,0 +1,19 @@
+template,field,required,validation_rule
+Task Input,task_id,yes,Stable unique ID
+Task Input,title,yes,Action-oriented summary
+Task Input,owner,optional,Use role or approved name
+Task Input,status,yes,Use controlled status values
+Task Input,due_date,optional,ISO 8601 date or Not provided
+Task Input,blocker,optional,Describe dependency without secrets
+Meeting Action,decision_or_action,yes,Separate decision from proposal
+Meeting Action,evidence_reference,optional,Timestamp or source paragraph
+Meeting Action,owner,optional,Not specified if absent
+Meeting Action,due_date,optional,ISO 8601 or Not specified
+KPI,metric_name,yes,Consistent definition
+KPI,value,yes,Numeric or explicit text value
+KPI,unit,yes,Percent currency count etc
+KPI,period,yes,Start and end dates
+KPI,denominator,optional,Required for rates where applicable
+Risk,risk_statement,yes,Cause event impact
+Risk,control_owner,optional,Role not invented individual
+Risk,evidence,optional,Link or record reference
