@@ -1,0 +1,14 @@
+# Python / FastAPI Pull Request Checklist
+- [ ] Requirement and acceptance criterion linked
+- [ ] Scope and non-goals respected
+- [ ] Request and response schemas validated
+- [ ] Authorization checked at the resource/action boundary
+- [ ] Errors return stable, documented semantics
+- [ ] External calls have timeout and bounded retry behavior
+- [ ] Mutating operations are idempotent where required
+- [ ] Logs exclude secrets and unnecessary personal data
+- [ ] Tests cover success, invalid input and failure paths
+- [ ] Dependency changes justified and lockfile updated
+- [ ] Migration and rollback implications documented
+- [ ] OpenAPI/docs/examples updated
+- [ ] Manual reviewer approval recorded
