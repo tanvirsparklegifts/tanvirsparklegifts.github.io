@@ -1,0 +1,5 @@
+date,channel,content_pillar,topic,source_asset,format,objective,cta,approval_owner,status,performance_note
+2027-01-01,LinkedIn,Education,[topic],[source],Post,Awareness,[approved CTA],[owner],Draft,
+2027-01-03,Email,Product,[topic],[source],Newsletter,Consideration,[approved CTA],[owner],Draft,
+2027-01-05,Short video,Behind the scenes,[topic],[source],Script,Engagement,[approved CTA],[owner],Draft,
+2027-01-07,Carousel,How-to,[topic],[source],7 slides,Education,[approved CTA],[owner],Draft,
