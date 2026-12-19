@@ -1,0 +1,14 @@
+# Research Reproducibility Checklist
+- [ ] Question, scope and date range recorded
+- [ ] Search and selection method documented
+- [ ] Primary sources prioritized where available
+- [ ] Source register includes publisher, date, URL and access date
+- [ ] Claims split into atomic propositions
+- [ ] Material claims linked to exact source locators
+- [ ] Calculations include formula, units and denominator
+- [ ] Conflicting evidence logged, not hidden
+- [ ] Publication date distinguished from event date
+- [ ] Inference clearly separated from fact
+- [ ] Quotations checked against original context
+- [ ] Reviewer independently spot-checked material claims
+- [ ] Limitations and unverified claims disclosed
