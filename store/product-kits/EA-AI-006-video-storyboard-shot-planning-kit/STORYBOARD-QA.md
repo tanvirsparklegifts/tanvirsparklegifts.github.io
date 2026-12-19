@@ -1,0 +1,12 @@
+# Storyboard & Shot Planning QA
+- [ ] Every shot has a unique ID and scene reference
+- [ ] Shot durations sum to target runtime
+- [ ] Each shot contains one primary action
+- [ ] Camera movement is feasible and clearly directed
+- [ ] Screen direction and eyelines match
+- [ ] Character, wardrobe, props and location continuity recorded
+- [ ] Audio, dialogue, captions and transitions accounted for
+- [ ] Visual and music references are rights-cleared
+- [ ] Captions and on-screen text are legible
+- [ ] Generated footage reviewed for artifacts and unintended content
+- [ ] Final aspect ratio, frame rate and export settings confirmed
