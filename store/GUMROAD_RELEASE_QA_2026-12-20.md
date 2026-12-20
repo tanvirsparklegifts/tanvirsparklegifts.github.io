@@ -51,5 +51,13 @@ These tests do not prove live Binance availability, live Telegram delivery, Bitg
 - Telegram manifest confirms three legacy attachments and five v2.0-labelled attachments. There are two setup guides and two source files labelled v2.0; the listing's own instruction to ignore earlier files remains a material buyer-delivery defect.
 - The Gumroad connector exposes no attachment download or delete action. No safe in-place cleanup or binary inspection can be completed through this connection.
 
+
+## Remediation actions — companion files attached
+- Added `EA-AIRDROP-TRACKER-v1.0.0.csv` and `EA-AIRDROP-TRACKER-START-HERE-v1.0.0.txt` to the unpublished Airdrop Tracker draft through Gumroad's connected file-attachment action.
+- Added `EA-PORTFOLIO-TRACKER-v1.0.0.csv` and `EA-PORTFOLIO-TRACKER-START-HERE-v1.0.0.txt` to the unpublished Portfolio Tracker draft.
+- Re-fetched both manifests and verified all four new companion files are attached. Original XLSX attachments remain present; their binary contents are still not accessible through the connector and have not been replaced or certified.
+- The portfolio CSV contains the 10-column template and row-2 formulas for cost basis, market value, unrealized P&L and return. The airdrop CSV contains the 12-column task/reward tracker header and a starter row. Both guides include use instructions and security warnings.
+- Both products remain unpublished; their prices and checkout state were not changed. These companion CSVs are additive remediation, not proof that the existing XLSX binaries are correct.
+
 ## Safety and publication guardrail
 All three Gumroad products remained unpublished throughout this QA pass. No publish, price change, cover change, file replacement or checkout action was performed.
