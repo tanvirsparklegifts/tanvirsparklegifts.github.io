@@ -44,5 +44,12 @@ These tests do not prove live Binance availability, live Telegram delivery, Bitg
 4. Align the GitHub product kit with the actual Gumroad release version and add a repeatable test suite for the released source.
 5. Perform a controlled buyer-download test only through an authorized Gumroad test mechanism, without publishing to the public storefront.
 
+## Follow-up verification — 2026-12-20
+- GitHub Actions `Website QA` for commit `6628422a14e044c0841a42166d0f9fae39bd7ad5` completed with conclusion `success` (push event).
+- Re-fetched all three Gumroad product records and attachment manifests. All three remain unpublished; prices remain $4.99, $6.99 and $7.99 respectively; each listing still reports zero sales.
+- Airdrop and portfolio product descriptions each promise one XLSX attachment; manifests confirm the expected filenames and byte sizes, but the connector still does not expose file bytes. Binary QA remains blocked.
+- Telegram manifest confirms three legacy attachments and five v2.0-labelled attachments. There are two setup guides and two source files labelled v2.0; the listing's own instruction to ignore earlier files remains a material buyer-delivery defect.
+- The Gumroad connector exposes no attachment download or delete action. No safe in-place cleanup or binary inspection can be completed through this connection.
+
 ## Safety and publication guardrail
 All three Gumroad products remained unpublished throughout this QA pass. No publish, price change, cover change, file replacement or checkout action was performed.
