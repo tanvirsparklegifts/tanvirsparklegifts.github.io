@@ -57,7 +57,7 @@
 Prices are initial USD list-price recommendations, tiered by expected implementation value and package depth. Revisit after competitor benchmarking, package QA and platform fees. Existing three prices were not changed.
 
 ## Remaining work
-1. Create the remaining 27 drafts in subsequent Gumroad quota windows (3 new drafts created today, then 10 + 10 + 4 as quota permits).
+1. Create the remaining 27 drafts in subsequent Gumroad quota windows (10 + 10 + 7, subject to the account's rolling quota).
 2. Attach AI STUDIO and GAMES division covers and create individual product covers where useful.
 3. Attach the verified customer package for every SKU; never substitute a draft description for a downloadable deliverable.
 4. Verify each manifest, archive integrity, version, licence, dependencies, compatibility, previews and support boundaries.
